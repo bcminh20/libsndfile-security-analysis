@@ -1,0 +1,1949 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c:19:
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:36:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/config.h:44:9: warning: 'HAVE_EXTERNAL_XIPH_LIBS' macro redefined [-Wmacro-redefined]
+   44 | #define HAVE_EXTERNAL_XIPH_LIBS 0
+      |         ^
+<command line>:8:9: note: previous definition is here
+    8 | #define HAVE_EXTERNAL_XIPH_LIBS 1
+      |         ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c:27:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+   28 | #if COMPILER_IS_GCC && CPU_IS_X86
+      |                        ^
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:22: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                  ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c:27:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:42: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                      ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c:27:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:62: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                                          ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c:27:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:82: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                                                              ^
+Converting
+WARNING: no definition for external symbol stdin declared at file /esbmc-vfs/libc/headers/stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file /esbmc-vfs/libc/headers/stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file /esbmc-vfs/libc/headers/stdio.h line 31 column 1
+WARNING: no definition for external symbol errno declared at file /esbmc-vfs/libc/library/stdlib.c line 13 column 1
+Generating GOTO Program
+GOTO program creation time: 0.362s
+GOTO program processing time: 0.007s
+Starting Bounded Model Checking
+WARNING: no body for function psf_binheader_readf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_binheader_readf
+WARNING: no body for function psf_binheader_readf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_ftell
+WARNING: no body for function psf_ftell
+WARNING: no body for function psf_binheader_readf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_ftell
+WARNING: no body for function psf_fseek
+WARNING: no body for function psf_binheader_writef
+WARNING: no body for function psf_binheader_writef
+WARNING: no body for function psf_binheader_writef
+WARNING: no body for function psf_binheader_writef
+WARNING: no body for function psf_fwrite
+WARNING: no body for function psf_fseek
+WARNING: no body for function ulaw_init
+WARNING: no body for function pcm_init
+WARNING: no body for function pcm_init
+WARNING: no body for function alaw_init
+WARNING: no body for function float32_init
+WARNING: no body for function double64_init
+WARNING: no body for function g72x_init
+WARNING: no body for function g72x_init
+WARNING: no body for function g72x_init
+Symex completed in: 0.006s (447 assignments)
+Caching time: 0.001s (removed 52 assertions)
+Slicing time: 0.000s (removed 200 assignments)
+Generated 152 VCC(s), 99 remaining after simplification (195 assignments)
+No solver specified; defaulting to bitwuzla
+Slicing time: 0.000s (removed 94 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 109 column 2 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 109 column 2 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 109 column 2 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 95 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 299 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 95 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 299 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 93 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 300 column 4 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 1684960046 (01100100 01101110 01110011 00101110)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 300 column 4 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 300 column 4 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 93 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 305 column 7 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 93 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 305 column 7 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 92 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 306 column 4 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 306 column 4 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 306 column 4 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 89 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 315 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 315 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 315 column 2 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  psf->fileoffset > 0 => !overflow("unary-", 1)
+
+Slicing time: 0.000s (removed 92 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 315 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 86 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 320 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 320 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 320 column 2 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 88 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 321 column 4 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 88 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 321 column 4 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 321 column 4 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 321 column 4 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 88 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 324 column 7 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 88 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 324 column 7 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 85 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 324 column 7 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 324 column 7 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 324 column 7 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 87 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 326 column 7 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 84 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 326 column 7 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 326 column 7 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 326 column 7 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 86 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 327 column 4 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 86 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 327 column 4 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 327 column 4 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 327 column 4 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 83 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 331 column 4 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 331 column 4 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 331 column 4 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  !overflow("-", psf->filelength, (signed long int)au_fmt.dataoffset)
+
+Slicing time: 0.000s (removed 86 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 331 column 4 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 89 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 336 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 336 column 3 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 336 column 3 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 86 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 337 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 337 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 337 column 2 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  !overflow("-", psf->filelength, psf->dataoffset)
+
+Slicing time: 0.000s (removed 89 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 337 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 337 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 337 column 2 function au_read_header
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  !overflow("-", psf->filelength, psf->dataoffset)
+
+Slicing time: 0.001s (removed 86 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 339 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 339 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 339 column 2 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 84 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 340 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 340 column 3 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 340 column 3 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  !overflow("-", psf->dataoffset, return_value$_psf_ftell$1)
+
+Slicing time: 0.000s (removed 86 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 340 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 340 column 3 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 340 column 3 function au_read_header
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  !overflow("-", psf->dataoffset, return_value$_psf_ftell$1)
+
+Slicing time: 0.000s (removed 89 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 342 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 342 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 342 column 2 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 89 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 343 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 343 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 343 column 2 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 86 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 346 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 346 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 346 column 2 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 88 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 347 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 347 column 3 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 347 column 3 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 85 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 348 column 7 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 348 column 7 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 348 column 7 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 87 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 349 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 349 column 3 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 349 column 3 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 89 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 353 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 292 column 3 function au_read_header thread 0
+----------------------------------------------------
+  au_fmt = { .dataoffset = 0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 293 column 2 function au_read_header thread 0
+----------------------------------------------------
+  marker = 779316836 (00101110 01110011 01101110 01100100)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 353 column 2 function au_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 353 column 2 function au_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 81 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 357 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 78 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 357 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 81 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 358 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.001s (removed 80 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 363 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 363 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 80 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 364 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 79 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 369 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 369 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 79 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 370 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 78 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 375 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 75 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 375 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 78 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 376 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 381 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 74 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 381 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 382 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 387 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 73 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 387 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 388 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 75 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 393 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 72 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 393 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 75 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 394 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 74 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 399 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 71 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 399 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 74 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 400 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 73 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 405 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 70 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 405 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 73 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 406 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.001s (removed 72 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 411 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 69 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 411 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 72 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 412 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 71 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 417 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 68 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 417 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 71 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 418 column 5 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.001s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 447 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 447 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 80 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on mul at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 447 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 80 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 447 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 447 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 447 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 449 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 77 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 449 column 2 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 79 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 79 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'division by zero at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 79 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on div at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 79 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 76 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 450 column 3 function au_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 73 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 114 column 2 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 114 column 2 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 114 column 2 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 72 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 117 column 2 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 117 column 2 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 117 column 2 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 72 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 119 column 2 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 119 column 2 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 119 column 2 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 73 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 120 column 4 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 120 column 4 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 120 column 4 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 71 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 121 column 3 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 121 column 3 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 121 column 3 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 72 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 122 column 4 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 122 column 4 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 122 column 4 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 70 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 123 column 8 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 123 column 8 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 123 column 8 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 71 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 124 column 4 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 124 column 4 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 124 column 4 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 70 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 203 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 203 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 203 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 69 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 216 column 13 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 216 column 13 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 216 column 13 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 48 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 218 column 10 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 218 column 10 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 218 column 10 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 218 column 3 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 218 column 3 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 218 column 3 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 221 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 221 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 221 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 48 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 222 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 222 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 222 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 228 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 228 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 228 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 236 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 236 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 236 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 237 column 3 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 239 column 3 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 239 column 3 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 239 column 3 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 241 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 241 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 241 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 242 column 4 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 242 column 4 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 243 column 3 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 243 column 3 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 243 column 3 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 245 column 7 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 245 column 7 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 245 column 7 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 246 column 4 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 246 column 4 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 43 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 247 column 3 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 247 column 3 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 247 column 3 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 250 column 10 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 250 column 10 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 250 column 10 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 43 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 250 column 3 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 250 column 3 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 250 column 3 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 43 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 253 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 253 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 253 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 43 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 255 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 255 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 255 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 42 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 256 column 3 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 256 column 3 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 256 column 3 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 258 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 258 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 258 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 42 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 263 column 2 function au_write_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 263 column 2 function au_write_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 263 column 2 function au_write_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 34 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 127 column 4 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 127 column 4 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 127 column 4 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 36 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 129 column 3 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 129 column 3 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 129 column 3 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 36 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 132 column 2 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 132 column 2 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 132 column 2 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 34 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 134 column 2 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 134 column 2 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 134 column 2 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  !overflow("*", psf->bytewidth, psf->sf.channels)
+
+Slicing time: 0.000s (removed 36 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on mul at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 134 column 2 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 134 column 2 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 134 column 2 function au_open
+  arithmetic overflow on mul
+  CWE: CWE-190, CWE-191
+  !overflow("*", psf->bytewidth, psf->sf.channels)
+
+Slicing time: 0.000s (removed 26 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 166 column 5 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 117 column 2 function au_open thread 0
+----------------------------------------------------
+  subformat = 48 (00000000 00000000 00000000 00110000)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 166 column 5 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 166 column 5 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 25 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 171 column 5 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 117 column 2 function au_open thread 0
+----------------------------------------------------
+  subformat = 49 (00000000 00000000 00000000 00110001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 171 column 5 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 171 column 5 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 176 column 5 function au_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 117 column 2 function au_open thread 0
+----------------------------------------------------
+  subformat = 50 (00000000 00000000 00000000 00110010)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 176 column 5 function au_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c line 176 column 5 function au_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+BMC program time: 0.597s
+
+** Results:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c, function au_open
+  FAILED       [au_open.invalid-pointer-dereference.1]           line 109  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.2]           line 114  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.3]           line 117  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.4]           line 119  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.5]           line 120  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.6]           line 121  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.7]           line 122  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.8]           line 123  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.9]           line 124  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.10]          line 127  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.11]          line 129  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.12]          line 132  dereference failure: invalid pointer
+  FAILED       [au_open.arithmetic-overflow.1]                   line 134  arithmetic overflow on mul
+  FAILED       [au_open.invalid-pointer-dereference.13]          line 134  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.14]          line 166  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.15]          line 171  dereference failure: invalid pointer
+  FAILED       [au_open.invalid-pointer-dereference.16]          line 176  dereference failure: invalid pointer
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c, function au_read_header
+  PASSED       [au_read_header.arithmetic-overflow.1]            line 299  arithmetic overflow on shl [!overflow("shl", 115, 8)]
+  PASSED       [au_read_header.arithmetic-overflow.2]            line 299  arithmetic overflow on shl [!overflow("shl", 110, 16)]
+  FAILED       [au_read_header.invalid-pointer-dereference.1]    line 300  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.3]            line 305  arithmetic overflow on shl [!overflow("shl", 110, 8)]
+  PASSED       [au_read_header.arithmetic-overflow.4]            line 305  arithmetic overflow on shl [!overflow("shl", 115, 16)]
+  FAILED       [au_read_header.invalid-pointer-dereference.2]    line 306  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.5]            line 315  arithmetic overflow on neg
+  FAILED       [au_read_header.invalid-pointer-dereference.3]    line 315  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.4]    line 320  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.6]            line 321  arithmetic overflow on add
+  FAILED       [au_read_header.invalid-pointer-dereference.5]    line 321  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.7]            line 324  arithmetic overflow on add
+  PASSED       [au_read_header.arithmetic-overflow.8]            line 324  arithmetic overflow on neg
+  FAILED       [au_read_header.invalid-pointer-dereference.6]    line 324  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.9]            line 326  arithmetic overflow on add
+  FAILED       [au_read_header.invalid-pointer-dereference.7]    line 326  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.10]           line 327  arithmetic overflow on add
+  FAILED       [au_read_header.invalid-pointer-dereference.8]    line 327  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.11]           line 331  arithmetic overflow on sub
+  FAILED       [au_read_header.invalid-pointer-dereference.9]    line 331  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.10]   line 336  dereference failure: invalid pointer
+  FAILED       [au_read_header.arithmetic-overflow.12]           line 337  arithmetic overflow on sub
+  FAILED       [au_read_header.invalid-pointer-dereference.11]   line 337  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.12]   line 339  dereference failure: invalid pointer
+  FAILED       [au_read_header.arithmetic-overflow.13]           line 340  arithmetic overflow on sub
+  FAILED       [au_read_header.invalid-pointer-dereference.13]   line 340  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.14]   line 342  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.15]   line 343  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.16]   line 346  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.17]   line 347  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.18]   line 348  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.19]   line 349  dereference failure: invalid pointer
+  FAILED       [au_read_header.invalid-pointer-dereference.20]   line 353  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.21]   line 357  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.22]   line 358  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.23]   line 363  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.24]   line 364  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.25]   line 369  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.26]   line 370  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.27]   line 375  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.28]   line 376  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.29]   line 381  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.30]   line 382  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.31]   line 387  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.32]   line 388  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.33]   line 393  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.34]   line 394  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.35]   line 399  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.36]   line 400  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.37]   line 405  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.38]   line 406  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.39]   line 411  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.40]   line 412  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.41]   line 417  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.42]   line 418  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.14]           line 447  arithmetic overflow on mul
+  PASSED       [au_read_header.invalid-pointer-dereference.43]   line 447  dereference failure: invalid pointer
+  PASSED       [au_read_header.invalid-pointer-dereference.44]   line 449  dereference failure: invalid pointer
+  PASSED       [au_read_header.arithmetic-overflow.15]           line 450  arithmetic overflow on div
+  PASSED       [au_read_header.arithmetic-overflow.16]           line 450  arithmetic overflow on sub
+  PASSED       [au_read_header.invalid-pointer-dereference.45]   line 450  dereference failure: invalid pointer
+  PASSED       [au_read_header.division-by-zero.1]               line 450  division by zero
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/au.c, function au_write_header
+  FAILED       [au_write_header.invalid-pointer-dereference.1]   line 203  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.2]   line 216  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.3]   line 218  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.4]   line 218  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.5]   line 221  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.6]   line 222  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.7]   line 228  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.8]   line 236  dereference failure: invalid pointer
+  PASSED       [au_write_header.arithmetic-overflow.1]           line 237  arithmetic overflow on neg
+  FAILED       [au_write_header.invalid-pointer-dereference.9]   line 239  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.10]  line 241  dereference failure: invalid pointer
+  PASSED       [au_write_header.arithmetic-overflow.2]           line 242  arithmetic overflow on shl [!overflow("shl", 115, 8)]
+  PASSED       [au_write_header.arithmetic-overflow.3]           line 242  arithmetic overflow on shl [!overflow("shl", 110, 16)]
+  FAILED       [au_write_header.invalid-pointer-dereference.11]  line 243  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.12]  line 245  dereference failure: invalid pointer
+  PASSED       [au_write_header.arithmetic-overflow.4]           line 246  arithmetic overflow on shl [!overflow("shl", 110, 8)]
+  PASSED       [au_write_header.arithmetic-overflow.5]           line 246  arithmetic overflow on shl [!overflow("shl", 115, 16)]
+  FAILED       [au_write_header.invalid-pointer-dereference.13]  line 247  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.14]  line 250  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.15]  line 250  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.16]  line 253  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.17]  line 255  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.18]  line 256  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.19]  line 258  dereference failure: invalid pointer
+  FAILED       [au_write_header.invalid-pointer-dereference.20]  line 263  dereference failure: invalid pointer
+/esbmc-vfs/libc/library/string.c, function memset
+  PASSED       [memset.null-pointer-dereference.1]               line 360  dereference failure: NULL pointer
+
+** 59 of 105 properties failed, 46 passed
+Solver: Bitwuzla 0.9.0 • Decision procedure total time: 0.260s • Avg: 0.002s/property
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

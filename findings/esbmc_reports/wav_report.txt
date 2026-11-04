@@ -1,0 +1,1780 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c:20:
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:36:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/config.h:44:9: warning: 'HAVE_EXTERNAL_XIPH_LIBS' macro redefined [-Wmacro-redefined]
+   44 | #define HAVE_EXTERNAL_XIPH_LIBS 0
+      |         ^
+<command line>:8:9: note: previous definition is here
+    8 | #define HAVE_EXTERNAL_XIPH_LIBS 1
+      |         ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c:30:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+   28 | #if COMPILER_IS_GCC && CPU_IS_X86
+      |                        ^
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:22: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                  ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c:30:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:42: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                      ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c:30:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:62: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                                          ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c:30:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:82: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                                                              ^
+Converting
+WARNING: no definition for external symbol stdin declared at file /esbmc-vfs/libc/headers/stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file /esbmc-vfs/libc/headers/stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file /esbmc-vfs/libc/headers/stdio.h line 31 column 1
+WARNING: no definition for external symbol errno declared at file /esbmc-vfs/libc/library/stdlib.c line 13 column 1
+Generating GOTO Program
+GOTO program creation time: 0.571s
+GOTO program processing time: 0.014s
+Starting Bounded Model Checking
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_binheader_readf
+WARNING: no body for function psf_binheader_readf
+WARNING: no body for function psf_ftell
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_fseek
+WARNING: no body for function psf_binheader_readf
+WARNING: no body for function psf_fseek
+WARNING: no body for function wavlike_srate2blocksize
+Unwinding loop 8 iteration 1   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Not unwinding loop 8 iteration 2   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+WARNING: no body for function pcm_init
+WARNING: no body for function ulaw_init
+WARNING: no body for function alaw_init
+WARNING: no body for function float32_init
+WARNING: no body for function double64_init
+WARNING: no body for function wavlike_ima_init
+WARNING: no body for function wavlike_msadpcm_init
+WARNING: no body for function g72x_init
+WARNING: no body for function gsm610_init
+No target candidate for function call *psf->write_header
+Symex completed in: 0.009s (435 assignments)
+Caching time: 0.000s (removed 42 assertions)
+Slicing time: 0.001s (removed 232 assignments)
+Generated 119 VCC(s), 75 remaining after simplification (161 assignments)
+No solver specified; defaulting to bitwuzla
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalidated dynamic object at file /esbmc-vfs/libc/library/string.c line 360 column 3 function memset' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim ' dereference failure: NULL pointer at file /esbmc-vfs/libc/library/string.c line 360 column 3 function memset' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 165 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 165 column 2 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 165 column 2 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalidated dynamic object at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 167 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: array bounds violated: heap object at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 167 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: NULL pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 167 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 168 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 168 column 2 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 168 column 2 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 170 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 170 column 2 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 170 column 2 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 291 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 291 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 291 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 299 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 300 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 300 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 300 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 306 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 306 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 306 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 306 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 306 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 624 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 624 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 624 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 627 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 627 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 627 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 630 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 630 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 630 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 637 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 637 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 637 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 639 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 639 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 639 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 641 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 641 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 641 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 647 column 3 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 647 column 3 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 647 column 3 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 647 column 3 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 652 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 652 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 652 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 654 column 2 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 654 column 2 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 654 column 2 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 655 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 655 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 655 column 4 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  !overflow("-", psf->filelength, psf->dataoffset)
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 655 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 655 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 655 column 4 function wav_read_header
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  !overflow("-", psf->filelength, psf->dataoffset)
+
+Slicing time: 0.000s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(invalid-object)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  !overflow("-", psf->filelength, psf->dataoffset)
+
+Slicing time: 0.001s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(invalid-object)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  !overflow("-", psf->filelength, psf->dataoffset)
+
+Slicing time: 0.001s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'division by zero at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(invalid-object)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header
+  division by zero
+  CWE: CWE-369
+  (signed long int)psf->blockwidth != 0
+
+Slicing time: 0.001s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on div at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(invalid-object)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 656 column 4 function wav_read_header
+  arithmetic overflow on div
+  CWE: CWE-190, CWE-191
+  !overflow("/", psf->filelength - psf->dataoffset, (signed long int)psf->blockwidth)
+
+Slicing time: 0.001s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  (signed long int)psf->blockwidth != 0
+
+Slicing time: 0.000s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'division by zero at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header
+  division by zero
+  CWE: CWE-369
+  (signed long int)psf->blockwidth != 0
+
+Slicing time: 0.000s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on div at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 294 column 6 function wav_read_header thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)INVALID4294967295
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 658 column 4 function wav_read_header
+  arithmetic overflow on div
+  CWE: CWE-190, CWE-191
+  !overflow("/", psf->datalength, (signed long int)psf->blockwidth)
+
+Slicing time: 0.001s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 174 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 175 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 176 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 181 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 181 column 2 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 181 column 2 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 182 column 4 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 182 column 4 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 182 column 4 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalidated dynamic object at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 185 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 49 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: array bounds violated: heap object at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 185 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: NULL pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 185 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 191 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 191 column 3 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 191 column 3 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  !overflow("*", psf->bytewidth, psf->sf.channels)
+
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on mul at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 191 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 191 column 3 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 191 column 3 function wav_open
+  arithmetic overflow on mul
+  CWE: CWE-190, CWE-191
+  !overflow("*", psf->bytewidth, psf->sf.channels)
+
+Slicing time: 0.001s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 194 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 194 column 3 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 194 column 3 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 197 column 8 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 197 column 8 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 197 column 8 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 198 column 4 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 198 column 4 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 198 column 4 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 200 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 200 column 3 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 200 column 3 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 201 column 5 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 201 column 5 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 201 column 5 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 202 column 4 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 202 column 4 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 202 column 4 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 203 column 4 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 203 column 4 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 203 column 4 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 204 column 4 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 204 column 4 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 204 column 4 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 208 column 18 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 18 (00000000 00000000 00000000 00010010)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 208 column 18 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 208 column 18 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  !overflow("*", psf->sf.samplerate, psf->sf.channels)
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on mul at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 208 column 18 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 18 (00000000 00000000 00000000 00010010)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 208 column 18 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 208 column 18 function wav_open
+  arithmetic overflow on mul
+  CWE: CWE-190, CWE-191
+  !overflow("*", psf->sf.samplerate, psf->sf.channels)
+
+Slicing time: 0.001s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 209 column 4 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 215 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 0 (00000000 00000000 00000000 00000000)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 215 column 3 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 215 column 3 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 216 column 27 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 7 (00000000 00000000 00000000 00000111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 216 column 27 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 216 column 27 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'division by zero at file /esbmc-vfs/libc/library/stdlib.c line 112 column 3 function calloc' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalidated dynamic object at file /esbmc-vfs/libc/library/string.c line 360 column 3 function memset' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.001s (removed 48 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: NULL pointer at file /esbmc-vfs/libc/library/string.c line 351 column 5 function __memset_impl' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.001s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalidated dynamic object at file /esbmc-vfs/libc/library/string.c line 351 column 5 function __memset_impl' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: array bounds violated: heap object at file /esbmc-vfs/libc/library/string.c line 351 column 5 function __memset_impl' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 48 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: NULL pointer at file /esbmc-vfs/libc/library/string.c line 351 column 5 function __memset_impl' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalidated dynamic object at file /esbmc-vfs/libc/library/string.c line 351 column 5 function __memset_impl' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: array bounds violated: heap object at file /esbmc-vfs/libc/library/string.c line 351 column 5 function __memset_impl' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 39 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 216 column 5 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 7 (00000000 00000000 00000000 00000111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 216 column 5 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 216 column 5 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 38 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 218 column 4 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 7 (00000000 00000000 00000000 00000111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 218 column 4 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 218 column 4 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 221 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 15 (00000000 00000000 00000000 00001111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 221 column 3 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 221 column 3 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 222 column 3 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 15 (00000000 00000000 00000000 00001111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 222 column 3 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 222 column 3 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 225 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 65535 (00000000 00000000 11111111 11111111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 225 column 2 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 225 column 2 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 226 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 65535 (00000000 00000000 11111111 11111111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 226 column 2 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 226 column 2 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 22 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 273 column 2 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 6 (00000000 00000000 00000000 00000110)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 273 column 2 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 273 column 2 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 21 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 274 column 10 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.006s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 6 (00000000 00000000 00000000 00000110)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 274 column 10 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 274 column 10 function wav_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 37 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: forgotten memory: dynamic_1_array at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 277 column 1 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 65535 (00000000 00000000 11111111 11111111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 277 column 1 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 277 column 1 function wav_open
+  dereference failure: forgotten memory: dynamic_1_array
+  CWE: CWE-401
+
+Slicing time: 0.000s (removed 37 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: forgotten memory: dynamic_2_array at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 277 column 1 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 163 column 6 function wav_open thread 0
+----------------------------------------------------
+  wpriv = ( struct __anon_typedef_WAVLIKE_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/wavlike_h__302_9 *)(&dynamic_1_array[0])
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 179 column 2 function wav_open thread 0
+----------------------------------------------------
+  subformat = 7 (00000000 00000000 00000000 00000111)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 187 column 3 function wav_open thread 0
+----------------------------------------------------
+  format = 1245184 (00000000 00010011 00000000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 277 column 1 function wav_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 277 column 1 function wav_open
+  dereference failure: forgotten memory: dynamic_2_array
+  CWE: CWE-401
+
+Slicing time: 0.000s (removed 37 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: forgotten memory: dynamic_3_array at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c line 277 column 1 function wav_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+BMC program time: 0.571s
+
+** Results:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c, function wav_open
+  FAILED       [wav_open.invalid-pointer-dereference.1]          line 165  dereference failure: invalid pointer
+  PASSED       [wav_open.null-pointer-dereference.1]             line 167  dereference failure: NULL pointer
+  PASSED       [wav_open.heap-array-bounds-violated.1]           line 167  dereference failure: array bounds violated: heap object
+  PASSED       [wav_open.invalidated-dynamic-object.1]           line 167  dereference failure: invalidated dynamic object
+  FAILED       [wav_open.invalid-pointer-dereference.2]          line 168  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.3]          line 170  dereference failure: invalid pointer
+  PASSED       [wav_open.invalid-pointer-dereference.4]          line 174  dereference failure: invalid pointer
+  PASSED       [wav_open.invalid-pointer-dereference.5]          line 175  dereference failure: invalid pointer
+  PASSED       [wav_open.invalid-pointer-dereference.6]          line 176  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.7]          line 179  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.8]          line 181  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.9]          line 182  dereference failure: invalid pointer
+  PASSED       [wav_open.null-pointer-dereference.2]             line 185  dereference failure: NULL pointer
+  PASSED       [wav_open.heap-array-bounds-violated.2]           line 185  dereference failure: array bounds violated: heap object
+  PASSED       [wav_open.invalidated-dynamic-object.2]           line 185  dereference failure: invalidated dynamic object
+  FAILED       [wav_open.invalid-pointer-dereference.10]         line 187  dereference failure: invalid pointer
+  FAILED       [wav_open.arithmetic-overflow.1]                  line 191  arithmetic overflow on mul
+  FAILED       [wav_open.invalid-pointer-dereference.11]         line 191  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.12]         line 194  dereference failure: invalid pointer
+  PASSED       [wav_open.invalid-pointer-dereference.13]         line 195  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.14]         line 197  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.15]         line 198  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.16]         line 200  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.17]         line 201  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.18]         line 202  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.19]         line 203  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.20]         line 204  dereference failure: invalid pointer
+  FAILED       [wav_open.arithmetic-overflow.2]                  line 208  arithmetic overflow on mul
+  FAILED       [wav_open.invalid-pointer-dereference.21]         line 208  dereference failure: invalid pointer
+  PASSED       [wav_open.arithmetic-overflow.3]                  line 209  arithmetic overflow on neg
+  FAILED       [wav_open.invalid-pointer-dereference.22]         line 215  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.23]         line 216  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.24]         line 216  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.25]         line 218  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.26]         line 221  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.27]         line 222  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.28]         line 225  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.29]         line 226  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.30]         line 273  dereference failure: invalid pointer
+  FAILED       [wav_open.invalid-pointer-dereference.31]         line 274  dereference failure: invalid pointer
+  FAILED       [wav_open.memory-leak.1]                          line 277  dereference failure: forgotten memory: dynamic_1_array
+  FAILED       [wav_open.memory-leak.2]                          line 277  dereference failure: forgotten memory: dynamic_2_array
+  PASSED       [wav_open.memory-leak.3]                          line 277  dereference failure: forgotten memory: dynamic_3_array
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/wav.c, function wav_read_header
+  FAILED       [wav_read_header.invalid-pointer-dereference.1]   line 291  dereference failure: invalid pointer
+  FAILED       [wav_read_header.invalid-pointer-dereference.2]   line 294  dereference failure: invalid pointer
+  PASSED       [wav_read_header.arithmetic-overflow.1]           line 299  arithmetic overflow on neg
+  FAILED       [wav_read_header.invalid-pointer-dereference.3]   line 300  dereference failure: invalid pointer
+  PASSED       [wav_read_header.arithmetic-overflow.2]           line 306  arithmetic overflow on shl [!overflow("shl", 73, 8)]
+  PASSED       [wav_read_header.arithmetic-overflow.3]           line 306  arithmetic overflow on shl [!overflow("shl", 70, 16)]
+  FAILED       [wav_read_header.invalid-pointer-dereference.4]   line 306  dereference failure: invalid pointer
+  FAILED       [wav_read_header.invalid-pointer-dereference.5]   line 624  dereference failure: invalid pointer
+  FAILED       [wav_read_header.invalid-pointer-dereference.6]   line 627  dereference failure: invalid pointer
+  FAILED       [wav_read_header.invalid-pointer-dereference.7]   line 630  dereference failure: invalid pointer
+  FAILED       [wav_read_header.invalid-pointer-dereference.8]   line 637  dereference failure: invalid pointer
+  FAILED       [wav_read_header.invalid-pointer-dereference.9]   line 639  dereference failure: invalid pointer
+  FAILED       [wav_read_header.invalid-pointer-dereference.10]  line 641  dereference failure: invalid pointer
+  PASSED       [wav_read_header.arithmetic-overflow.4]           line 647  arithmetic overflow on shl [!overflow("shl", 118, 8)]
+  PASSED       [wav_read_header.arithmetic-overflow.5]           line 647  arithmetic overflow on shl [!overflow("shl", 112, 16)]
+  PASSED       [wav_read_header.arithmetic-overflow.6]           line 647  arithmetic overflow on shl [!(marker == ((unsigned int)(119 | 118 << 8 | 112 << 16) | 107 << 24)) => !overflow("shl", 103, 8)]
+  PASSED       [wav_read_header.arithmetic-overflow.7]           line 647  arithmetic overflow on shl [!(marker == ((unsigned int)(119 | 118 << 8 | 112 << 16) | 107 << 24)) => !overflow("shl", 103, 16)]
+  FAILED       [wav_read_header.invalid-pointer-dereference.11]  line 652  dereference failure: invalid pointer
+  FAILED       [wav_read_header.invalid-pointer-dereference.12]  line 654  dereference failure: invalid pointer
+  FAILED       [wav_read_header.arithmetic-overflow.8]           line 655  arithmetic overflow on sub
+  FAILED       [wav_read_header.invalid-pointer-dereference.13]  line 655  dereference failure: invalid pointer
+  FAILED       [wav_read_header.arithmetic-overflow.9]           line 656  arithmetic overflow on div
+  FAILED       [wav_read_header.arithmetic-overflow.10]          line 656  arithmetic overflow on sub
+  FAILED       [wav_read_header.invalid-pointer-dereference.14]  line 656  dereference failure: invalid pointer
+  FAILED       [wav_read_header.division-by-zero.1]              line 656  division by zero
+  FAILED       [wav_read_header.arithmetic-overflow.11]          line 658  arithmetic overflow on div
+  FAILED       [wav_read_header.invalid-pointer-dereference.15]  line 658  dereference failure: invalid pointer
+  FAILED       [wav_read_header.division-by-zero.2]              line 658  division by zero
+/esbmc-vfs/libc/library/stdlib.c, function calloc
+  PASSED       [calloc.division-by-zero.1]                       line 112  division by zero
+/esbmc-vfs/libc/library/string.c, function __memset_impl
+  PASSED       [__memset_impl.null-pointer-dereference.1]        line 351  dereference failure: NULL pointer
+  PASSED       [__memset_impl.heap-array-bounds-violated.1]      line 351  dereference failure: array bounds violated: heap object
+  PASSED       [__memset_impl.invalidated-dynamic-object.1]      line 351  dereference failure: invalidated dynamic object
+/esbmc-vfs/libc/library/string.c, function memset
+  PASSED       [memset.null-pointer-dereference.1]               line 360  dereference failure: NULL pointer
+  PASSED       [memset.invalidated-dynamic-object.1]             line 360  dereference failure: invalidated dynamic object
+
+** 52 of 77 properties failed, 25 passed
+Solver: Bitwuzla 0.9.0 • Decision procedure total time: 0.284s • Avg: 0.003s/property
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux
