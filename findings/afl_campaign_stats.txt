@@ -1,0 +1,79 @@
+/usr/bin/afl-whatsup status check tool for afl-fuzz by Michal Zalewski
+
+Try out the new tool: afl-health - full analysis, judgement, hints, ssh support!
+
+
+Individual fuzzers
+==================
+
+>>> ...libsndfile-1.0.28/programs/sndfile-convert instance: main (0 days, 18 hrs) fuzzer PID: 2856325 <<<
+
+  Instance is dead or running remotely, skipping.
+
+  last_find       : none seen yet
+  last_crash      : 9 hours, 15 minutes
+  last_hang       : none seen yet
+  cycles_wo_finds : not available
+  coverage        : 15.69%
+  stability       : 99.95%
+  cpu usage %, memory usage %
+  cycles 665, lifetime speed 399 execs/sec, items 808/1970 (41%)
+  pending 0/0, coverage 15.69%, crashes saved 16 (!)
+
+>>> /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/programs/sndfile-convert instance: s1 (0 days, 18 hrs) fuzzer PID: 2855095 <<<
+
+  Instance is dead or running remotely, skipping.
+
+  last_find       : none seen yet
+  last_crash      : 6 hours, 26 minutes
+  last_hang       : none seen yet
+  cycles_wo_finds : 0
+  coverage        : 15.69%
+  stability       : 99.95%
+  cpu usage %, memory usage %
+  cycles 137, lifetime speed 405 execs/sec, items 1778/1984 (89%)
+  pending 0/0, coverage 15.69%, crashes saved 15 (!)
+
+>>> /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/programs/sndfile-convert instance: s2 (0 days, 18 hrs) fuzzer PID: 2855096 <<<
+
+  Instance is dead or running remotely, skipping.
+
+  last_find       : none seen yet
+  last_crash      : 8 hours, 42 minutes
+  last_hang       : none seen yet
+  cycles_wo_finds : 0
+  coverage        : 15.69%
+  stability       : 99.95%
+  cpu usage %, memory usage %
+  cycles 145, lifetime speed 406 execs/sec, items 72/1951 (3%)
+  pending 0/0, coverage 15.69%, crashes saved 11 (!)
+
+>>> /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/programs/sndfile-convert instance: s3 (0 days, 18 hrs) fuzzer PID: 2855097 <<<
+
+  Instance is dead or running remotely, skipping.
+
+  last_find       : none seen yet
+  last_crash      : 8 hours, 26 minutes
+  last_hang       : none seen yet
+  cycles_wo_finds : not available
+  coverage        : 15.69%
+  stability       : 99.95%
+  cpu usage %, memory usage %
+  cycles 149, lifetime speed 403 execs/sec, items 986/1917 (51%)
+  pending 0/0, coverage 15.69%, crashes saved 14 (!)
+
+Summary stats
+=============
+
+        Fuzzers alive : 0
+       Dead or remote : 4 (included in stats)
+       Total run time : 3 days, 0 hours
+          Total execs : 105 millions
+     Cumulative speed : 1613 execs/sec
+        Pending items : 0 faves, 0 total
+     Coverage reached : 15.69%
+        Crashes saved : 56
+          Hangs saved : 0
+ Cycles without finds : 4/0/0/4
+   Time without finds : 0
+
