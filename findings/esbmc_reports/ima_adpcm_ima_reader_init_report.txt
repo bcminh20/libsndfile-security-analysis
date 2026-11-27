@@ -1,0 +1,687 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c:27:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+   28 | #if COMPILER_IS_GCC && CPU_IS_X86
+      |                        ^
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:22: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                  ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c:27:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:42: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                      ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c:27:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:62: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                                          ^
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c:27:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:82: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                                                              ^
+Converting
+WARNING: no definition for external symbol stdin declared at file /esbmc-vfs/libc/headers/stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file /esbmc-vfs/libc/headers/stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file /esbmc-vfs/libc/headers/stdio.h line 31 column 1
+WARNING: no definition for external symbol signgam declared at file /usr/include/math.h line 991 column 1
+WARNING: no definition for external symbol errno declared at file /esbmc-vfs/libc/library/stdlib.c line 13 column 1
+Generating GOTO Program
+GOTO program creation time: 0.462s
+GOTO program processing time: 0.024s
+Starting Bounded Model Checking
+Unwinding loop 8 iteration 1   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 2   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 3   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 4   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Not unwinding loop 8 iteration 5   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+WARNING: no body for function psf_get_filelen
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+WARNING: no body for function symex::invalid_object40
+Unwinding loop 8 iteration 1   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 2   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 3   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 4   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Not unwinding loop 8 iteration 5   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+WARNING: no body for function psf_fread
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+Unwinding loop 112 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 419 column 2 function wavlike_ima_decode_block
+WARNING: no body for function psf_log_printf
+Unwinding loop 112 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 419 column 2 function wavlike_ima_decode_block
+WARNING: no body for function psf_log_printf
+Unwinding loop 112 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 419 column 2 function wavlike_ima_decode_block
+WARNING: no body for function psf_log_printf
+Unwinding loop 112 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 419 column 2 function wavlike_ima_decode_block
+WARNING: no body for function psf_log_printf
+Not unwinding loop 112 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 419 column 2 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Not unwinding loop 114 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 115 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 442 column 2 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Not unwinding loop 114 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 115 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 442 column 2 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Not unwinding loop 114 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 115 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 442 column 2 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Not unwinding loop 114 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 115 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 442 column 2 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 114 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Unwinding loop 113 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 445 column 4 function wavlike_ima_decode_block
+Not unwinding loop 114 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 443 column 4 function wavlike_ima_decode_block
+Not unwinding loop 115 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 442 column 2 function wavlike_ima_decode_block
+Unwinding loop 116 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 458 column 2 function wavlike_ima_decode_block
+Unwinding loop 116 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 458 column 2 function wavlike_ima_decode_block
+Unwinding loop 116 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 458 column 2 function wavlike_ima_decode_block
+Unwinding loop 116 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 458 column 2 function wavlike_ima_decode_block
+Not unwinding loop 116 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 458 column 2 function wavlike_ima_decode_block
+Unwinding loop 8 iteration 1   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 2   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 3   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Unwinding loop 8 iteration 4   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+Not unwinding loop 8 iteration 5   file /esbmc-vfs/libc/library/string.c line 350 column 3 function __memset_impl
+WARNING: no body for function psf_fread
+WARNING: no body for function psf_log_printf
+Unwinding loop 88 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Not unwinding loop 88 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Not unwinding loop 89 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 90 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 275 column 2 function aiff_ima_decode_block
+Unwinding loop 88 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Not unwinding loop 88 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Not unwinding loop 89 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 90 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 275 column 2 function aiff_ima_decode_block
+Unwinding loop 88 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Not unwinding loop 88 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Not unwinding loop 89 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 90 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 275 column 2 function aiff_ima_decode_block
+Unwinding loop 88 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Not unwinding loop 88 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Not unwinding loop 89 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 90 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 275 column 2 function aiff_ima_decode_block
+Unwinding loop 88 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 88 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Not unwinding loop 88 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 289 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Unwinding loop 89 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Not unwinding loop 89 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 296 column 3 function aiff_ima_decode_block
+Not unwinding loop 90 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 275 column 2 function aiff_ima_decode_block
+Symex completed in: 2.497s (17753 assignments)
+Caching time: 0.099s (removed 6857 assertions)
+Slicing time: 0.997s (removed 1783 assignments)
+Generated 12910 VCC(s), 6013 remaining after simplification (9161 assignments)
+No solver specified; defaulting to bitwuzla
+Slicing time: 0.260s (removed 501 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 47 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 1.190s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.230s
+Slicing time: 0.362s (removed 501 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /esbmc-vfs/libc/library/libm/musl/exp2f_data.c line 12 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 1.485s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.201s
+Slicing time: 0.370s (removed 499 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c line 182 column 2 function ima_reader_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 1.568s
+Solving with solver Bitwuzla 0.9.0
+ERROR: Out of memory
+
+
+** Results:
+/esbmc-vfs/libc/library/libm/musl/__rem_pio2f.c
+  PASSED       [global.arithmetic-overflow.1]                             line  36  arithmetic overflow on floating-point ieee_div
+/esbmc-vfs/libc/library/libm/musl/cosf.c
+  PASSED       [global.arithmetic-overflow.2]                             line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)2) || !(isinf(IEEE_MUL((double)2, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.3]                             line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)1) || !(isinf(IEEE_MUL((double)1, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.4]                             line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)4) || !(isinf(IEEE_MUL((double)4, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.5]                             line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)3) || !(isinf(IEEE_MUL((double)3, 1.570796e+0)))]
+/esbmc-vfs/libc/library/libm/musl/exp2f_data.c
+  PASSED       [global.arithmetic-overflow.6]                             line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(6.755399e+15, (double)32)))]
+  PASSED       [global.arithmetic-overflow.7]                             line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(5.550362e-2, (double)32)))]
+  PASSED       [global.arithmetic-overflow.8]                             line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(5.550362e-2, (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.9]                             line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.10]                            line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(2.402285e-1, (double)32)))]
+  PASSED       [global.arithmetic-overflow.11]                            line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(2.402285e-1, (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(2.402285e-1, (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.12]                            line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(6.931472e-1, (double)32)))]
+  PASSED       [global.arithmetic-overflow.13]                            line  12  arithmetic overflow on floating-point ieee_mul
+  PASSED       [global.arithmetic-overflow.14]                            line  12  arithmetic overflow on shl
+/esbmc-vfs/libc/library/libm/musl/sinf.c
+  PASSED       [global.arithmetic-overflow.15]                            line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)1) || !(isinf(IEEE_MUL((double)1, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.16]                            line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)2) || !(isinf(IEEE_MUL((double)2, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.17]                            line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)3) || !(isinf(IEEE_MUL((double)3, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.18]                            line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)4) || !(isinf(IEEE_MUL((double)4, 1.570796e+0)))]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c
+  PASSED       [global.arithmetic-overflow.19]                            line  47  arithmetic overflow on neg
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c, function aiff_ima_decode_block
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.1]              line 261  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.2]              line 263  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.1]         line 263  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.1]       line 263  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.1]       line 263  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.2]         line 264  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.2]       line 264  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.2]       line 264  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.3]         line 266  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.3]       line 266  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.3]       line 266  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.3]              line 267  arithmetic overflow on mul
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.4]         line 267  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.4]       line 267  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.4]       line 267  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.4]              line 271  arithmetic overflow on mul
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.5]         line 271  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.5]       line 271  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.5]       line 271  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.5]              line 271  arithmetic overflow on mul
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.6]         line 271  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.6]       line 271  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.6]       line 271  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.7]         line 272  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.7]       line 272  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.7]       line 272  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.8]         line 275  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.8]       line 275  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.8]       line 275  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.6]              line 275  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.7]              line 276  arithmetic overflow on mul
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.9]         line 276  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.9]       line 276  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.9]       line 276  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.10]        line 277  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.10]      line 277  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.10]      line 277  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.8]              line 280  arithmetic overflow on shl
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.11]        line 280  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.assertion.1]                        line 280  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.11]      line 280  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalid-pointer-dereference.1]      line 280  dereference failure: invalid pointer
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.11]      line 280  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.12]        line 282  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.assertion.2]                        line 282  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.12]      line 282  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalid-pointer-dereference.2]      line 282  dereference failure: invalid pointer
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.12]      line 282  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.9]              line 289  arithmetic overflow on sub
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.13]        line 289  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.13]      line 289  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.13]      line 289  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.10]             line 289  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.11]             line 290  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.14]        line 290  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.assertion.3]                        line 290  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.14]      line 290  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalid-pointer-dereference.3]      line 290  dereference failure: invalid pointer
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.14]      line 290  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.12]             line 291  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.13]             line 291  arithmetic overflow on mul [!overflow("*", 2, k)]
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.14]             line 291  arithmetic overflow on mul [!overflow("*", pima->channels, 2 * k + 0)]
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.15]        line 291  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.assertion.4]                        line 291  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.15]      line 291  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalid-pointer-dereference.4]      line 291  dereference failure: invalid pointer
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.15]      line 291  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.15]             line 292  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.16]             line 292  arithmetic overflow on mul [!overflow("*", 2, k)]
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.17]             line 292  arithmetic overflow on mul [!overflow("*", pima->channels, 2 * k + 1)]
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.16]        line 292  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.assertion.5]                        line 292  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.16]      line 292  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalid-pointer-dereference.5]      line 292  dereference failure: invalid pointer
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.16]      line 292  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.17]        line 296  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.17]      line 296  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.17]      line 296  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.18]             line 296  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.array-bounds-violated.1]            line 297  array bounds violated: array `ima_step_size' lower bound
+  NOT CHECKED  [aiff_ima_decode_block.array-bounds-violated.2]            line 297  array bounds violated: array `ima_step_size' upper bound
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.19]             line 299  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.20]             line 299  arithmetic overflow on mul
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.18]        line 299  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.assertion.6]                        line 299  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.18]      line 299  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalid-pointer-dereference.6]      line 299  dereference failure: invalid pointer
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.18]      line 299  dereference failure: invalidated dynamic object
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.21]             line 301  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.array-bounds-violated.3]            line 301  array bounds violated: array `ima_indx_adjust' lower bound
+  NOT CHECKED  [aiff_ima_decode_block.array-bounds-violated.4]            line 301  array bounds violated: array `ima_indx_adjust' upper bound
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.22]             line 305  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.23]             line 306  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.24]             line 307  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.25]             line 308  arithmetic overflow on neg
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.26]             line 310  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.27]             line 311  arithmetic overflow on neg
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.28]             line 312  arithmetic overflow on neg
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.29]             line 316  arithmetic overflow on add
+  NOT CHECKED  [aiff_ima_decode_block.arithmetic-overflow.30]             line 316  arithmetic overflow on mul
+  NOT CHECKED  [aiff_ima_decode_block.null-pointer-dereference.19]        line 316  dereference failure: NULL pointer
+  NOT CHECKED  [aiff_ima_decode_block.assertion.7]                        line 316  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [aiff_ima_decode_block.heap-array-bounds-violated.19]      line 316  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [aiff_ima_decode_block.invalid-pointer-dereference.7]      line 316  dereference failure: invalid pointer
+  NOT CHECKED  [aiff_ima_decode_block.invalidated-dynamic-object.19]      line 316  dereference failure: invalidated dynamic object
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c, function clamp_ima_step_index
+  NOT CHECKED  [clamp_ima_step_index.arithmetic-overflow.1]               line  98  arithmetic overflow on sub
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c, function ima_reader_init
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.1]            line 182  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.1]                    line 185  arithmetic overflow on mul [!overflow("*", blockalign, psf->sf.channels)]
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.2]                    line 185  arithmetic overflow on mul [!overflow("*", 3, psf->sf.channels)]
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.3]                    line 185  arithmetic overflow on mul [!overflow("*", 3 * psf->sf.channels, samplesperblock)]
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.2]            line 185  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.3]            line 190  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.1]               line 192  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.1]             line 192  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.1]             line 192  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.4]                    line 193  arithmetic overflow on mul
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.2]               line 193  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.2]             line 193  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.4]            line 193  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.2]             line 193  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.3]               line 195  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.3]             line 195  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.5]            line 195  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.3]             line 195  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.4]               line 196  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.4]             line 196  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.4]             line 196  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.5]               line 197  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.5]             line 197  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.5]             line 197  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.6]            line 199  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.5]                    line 200  arithmetic overflow on sub [(_Bool)psf->dataend => !overflow("-", psf->dataend, psf->dataoffset)]
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.6]                    line 200  arithmetic overflow on sub [!(_Bool)psf->dataend => !overflow("-", psf->filelength, psf->dataoffset)]
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.7]            line 200  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.6]               line 203  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.6]             line 203  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.6]             line 203  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.7]               line 208  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.7]             line 208  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.7]             line 208  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.7]                    line 213  arithmetic overflow on modulus
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.8]               line 213  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.8]             line 213  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.8]            line 213  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.8]             line 213  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.division-by-zero.1]                       line 213  division by zero
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.8]                    line 214  arithmetic overflow on add
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.9]                    line 214  arithmetic overflow on div
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.9]               line 214  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.9]             line 214  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.9]            line 214  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.9]             line 214  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.division-by-zero.2]                       line 214  division by zero
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.10]                   line 216  arithmetic overflow on div
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.10]              line 216  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.10]            line 216  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.10]           line 216  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.10]            line 216  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.division-by-zero.3]                       line 216  division by zero
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.11]           line 218  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.11]                   line 221  arithmetic overflow on add
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.12]                   line 221  arithmetic overflow on div
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.13]                   line 221  arithmetic overflow on mul [!overflow("*", 4, pima->channels)]
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.14]                   line 221  arithmetic overflow on mul [!overflow("*", 2, pima->blocksize - 4 * pima->channels)]
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.15]                   line 221  arithmetic overflow on sub
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.11]              line 221  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.11]            line 221  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.11]            line 221  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.division-by-zero.4]                       line 221  division by zero
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.12]              line 223  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.12]            line 223  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.12]            line 223  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.13]              line 228  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.13]            line 228  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.13]            line 228  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.16]                   line 230  arithmetic overflow on mul
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.14]              line 230  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.14]            line 230  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.12]           line 230  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.14]            line 230  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.15]              line 235  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.15]            line 235  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.15]            line 235  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.17]                   line 236  arithmetic overflow on div
+  NOT CHECKED  [ima_reader_init.arithmetic-overflow.18]                   line 236  arithmetic overflow on mul
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.16]              line 236  dereference failure: NULL pointer
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.16]            line 236  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.13]           line 236  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.16]            line 236  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.division-by-zero.5]                       line 236  division by zero
+  NOT CHECKED  [ima_reader_init.assertion.1]                              line 244  dereference failure: Data object accessed with code type
+  NOT CHECKED  [ima_reader_init.null-pointer-dereference.17]              line 244  dereference failure: NULL pointer
+  PASSED       [ima_reader_init.assertion.2]                              line 244  dereference failure: Program code accessed with non-zero offset
+  NOT CHECKED  [ima_reader_init.heap-array-bounds-violated.17]            line 244  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.14]           line 244  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalidated-dynamic-object.17]            line 244  dereference failure: invalidated dynamic object
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.15]           line 246  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.16]           line 247  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.17]           line 248  dereference failure: invalid pointer
+  NOT CHECKED  [ima_reader_init.invalid-pointer-dereference.18]           line 249  dereference failure: invalid pointer
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/ima_adpcm.c, function wavlike_ima_decode_block
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.1]           line 406  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.1]      line 406  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.1]    line 406  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.1]    line 406  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.2]      line 407  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.2]    line 407  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.2]    line 407  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.3]      line 409  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.3]    line 409  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.3]    line 409  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.2]           line 410  arithmetic overflow on mul
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.4]      line 410  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.4]    line 410  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.4]    line 410  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.5]      line 414  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.5]    line 414  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.5]    line 414  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.6]      line 414  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.6]    line 414  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.6]    line 414  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.7]      line 415  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.7]    line 415  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.7]    line 415  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.8]      line 419  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.8]    line 419  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.8]    line 419  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.3]           line 419  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.4]           line 420  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.5]           line 420  arithmetic overflow on mul
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.6]           line 420  arithmetic overflow on shl
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.9]      line 420  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.1]                     line 420  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.9]    line 420  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.1]   line 420  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.9]    line 420  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.7]           line 422  arithmetic overflow on sub
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.8]           line 424  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.9]           line 424  arithmetic overflow on mul
+  PASSED       [wavlike_ima_decode_block.array-bounds-violated.1]         line 424  array bounds violated: array `stepindx' lower bound
+  PASSED       [wavlike_ima_decode_block.array-bounds-violated.2]         line 424  array bounds violated: array `stepindx' upper bound
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.10]     line 424  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.2]                     line 424  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.10]   line 424  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.2]   line 424  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.10]   line 424  dereference failure: invalidated dynamic object
+  PASSED       [wavlike_ima_decode_block.array-bounds-violated.3]         line 425  array bounds violated: array `stepindx' lower bound
+  PASSED       [wavlike_ima_decode_block.array-bounds-violated.4]         line 425  array bounds violated: array `stepindx' upper bound
+  PASSED       [wavlike_ima_decode_block.array-bounds-violated.5]         line 425  array bounds violated: array `stepindx' lower bound
+  PASSED       [wavlike_ima_decode_block.array-bounds-violated.6]         line 425  array bounds violated: array `stepindx' upper bound
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.10]          line 428  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.11]          line 428  arithmetic overflow on mul
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.11]     line 428  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.3]                     line 428  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.11]   line 428  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.3]   line 428  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.11]   line 428  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.12]     line 431  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.4]                     line 431  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.12]   line 431  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.4]   line 431  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.12]   line 431  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.12]          line 439  arithmetic overflow on mul
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.13]     line 439  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.13]   line 439  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.13]   line 439  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.14]     line 441  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.14]   line 441  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.14]   line 441  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.15]     line 442  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.15]   line 442  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.15]   line 442  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.16]     line 443  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.16]   line 443  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.16]   line 443  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.13]          line 443  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.14]          line 444  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.15]          line 445  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.17]     line 446  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.5]                     line 446  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.17]   line 446  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.5]   line 446  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.17]   line 446  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.16]          line 446  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.18]     line 447  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.6]                     line 447  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.18]   line 447  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.6]   line 447  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.18]   line 447  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.17]          line 448  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.19]     line 448  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.19]   line 448  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.19]   line 448  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.20]     line 449  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.7]                     line 449  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.20]   line 449  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.7]   line 449  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.20]   line 449  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.18]          line 450  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.21]     line 450  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.21]   line 450  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.21]   line 450  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.19]          line 453  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.20]          line 453  arithmetic overflow on mul
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.22]     line 453  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.22]   line 453  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.22]   line 453  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.21]          line 458  arithmetic overflow on mul
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.23]     line 458  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.23]   line 458  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.23]   line 458  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.24]     line 458  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.24]   line 458  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.24]   line 458  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.22]          line 458  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.23]          line 459  arithmetic overflow on modulus
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.25]     line 459  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.25]   line 459  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.25]   line 459  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.26]     line 461  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.8]                     line 461  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.26]   line 461  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.8]   line 461  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.26]   line 461  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.7]         line 463  array bounds violated: array `ima_step_size' lower bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.8]         line 463  array bounds violated: array `ima_step_size' upper bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.9]         line 463  array bounds violated: array `stepindx' lower bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.10]        line 463  array bounds violated: array `stepindx' upper bound
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.24]          line 464  arithmetic overflow on sub
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.27]     line 464  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.9]                     line 464  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.27]   line 464  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.9]   line 464  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.27]   line 464  dereference failure: invalidated dynamic object
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.25]          line 468  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.26]          line 470  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.27]          line 472  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.28]          line 474  arithmetic overflow on neg
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.29]          line 476  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.30]          line 480  arithmetic overflow on neg
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.31]          line 481  arithmetic overflow on neg
+  NOT CHECKED  [wavlike_ima_decode_block.arithmetic-overflow.32]          line 483  arithmetic overflow on add
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.11]        line 483  array bounds violated: array `ima_indx_adjust' lower bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.12]        line 483  array bounds violated: array `ima_indx_adjust' upper bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.13]        line 483  array bounds violated: array `stepindx' lower bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.14]        line 483  array bounds violated: array `stepindx' upper bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.15]        line 484  array bounds violated: array `stepindx' lower bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.16]        line 484  array bounds violated: array `stepindx' upper bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.17]        line 484  array bounds violated: array `stepindx' lower bound
+  NOT CHECKED  [wavlike_ima_decode_block.array-bounds-violated.18]        line 484  array bounds violated: array `stepindx' upper bound
+  NOT CHECKED  [wavlike_ima_decode_block.null-pointer-dereference.28]     line 486  dereference failure: NULL pointer
+  NOT CHECKED  [wavlike_ima_decode_block.assertion.10]                    line 486  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [wavlike_ima_decode_block.heap-array-bounds-violated.28]   line 486  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [wavlike_ima_decode_block.invalid-pointer-dereference.10]  line 486  dereference failure: invalid pointer
+  NOT CHECKED  [wavlike_ima_decode_block.invalidated-dynamic-object.28]   line 486  dereference failure: invalidated dynamic object
+/esbmc-vfs/libc/library/stdlib.c, function calloc
+  NOT CHECKED  [calloc.division-by-zero.1]                                line 112  division by zero
+/esbmc-vfs/libc/library/string.c, function __memset_impl
+  NOT CHECKED  [__memset_impl.null-pointer-dereference.1]                 line 351  dereference failure: NULL pointer
+  NOT CHECKED  [__memset_impl.assertion.1]                                line 351  dereference failure: Program code accessed with non-code type
+  NOT CHECKED  [__memset_impl.heap-array-bounds-violated.1]               line 351  dereference failure: array bounds violated: heap object
+  NOT CHECKED  [__memset_impl.invalid-pointer-dereference.1]              line 351  dereference failure: invalid pointer
+  NOT CHECKED  [__memset_impl.invalidated-dynamic-object.1]               line 351  dereference failure: invalidated dynamic object
+/esbmc-vfs/libc/library/string.c, function memset
+  NOT CHECKED  [memset.invalidated-dynamic-object.1]                      line 360  dereference failure: invalidated dynamic object
+
+** 0 of 380 properties failed, 26 passed, 354 not checked
+Solver: Bitwuzla 0.9.0 • Decision procedure total time: 3.106s • Avg: 0.119s/property
+This report is partial: the run stopped before every property reached a verdict, so properties are missing above, and a passing verdict holds only for the thread interleavings explored. Raise --multi-property-interleavings, or drop --multi-fail-fast, to check further.
+ERROR: SMT solver failed
+ESBMC version 8.6.0 64-bit x86_64 linux

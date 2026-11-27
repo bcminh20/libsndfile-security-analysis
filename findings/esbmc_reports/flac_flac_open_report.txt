@@ -1,0 +1,1490 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c
+Converting
+WARNING: no definition for external symbol stdin declared at file /esbmc-vfs/libc/headers/stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file /esbmc-vfs/libc/headers/stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file /esbmc-vfs/libc/headers/stdio.h line 31 column 1
+WARNING: no definition for external symbol signgam declared at file /usr/include/math.h line 991 column 1
+WARNING: no definition for external symbol FLAC_API_SUPPORTS_OGG_FLAC declared at file /usr/include/FLAC/export.h line 107 column 1
+WARNING: no definition for external symbol FLAC__VERSION_STRING declared at file /usr/include/FLAC/format.h line 159 column 1
+WARNING: no definition for external symbol FLAC__VENDOR_STRING declared at file /usr/include/FLAC/format.h line 165 column 1
+WARNING: no definition for external symbol FLAC__STREAM_SYNC_STRING declared at file /usr/include/FLAC/format.h line 168 column 1
+WARNING: no definition for external symbol FLAC__STREAM_SYNC declared at file /usr/include/FLAC/format.h line 173 column 1
+WARNING: no definition for external symbol FLAC__STREAM_SYNC_LEN declared at file /usr/include/FLAC/format.h line 176 column 1
+WARNING: no definition for external symbol FLAC__EntropyCodingMethodTypeString declared at file /usr/include/FLAC/format.h line 206 column 1
+WARNING: no definition for external symbol FLAC__ENTROPY_CODING_METHOD_PARTITIONED_RICE_ORDER_LEN declared at file /usr/include/FLAC/format.h line 240 column 1
+WARNING: no definition for external symbol FLAC__ENTROPY_CODING_METHOD_PARTITIONED_RICE_PARAMETER_LEN declared at file /usr/include/FLAC/format.h line 241 column 1
+WARNING: no definition for external symbol FLAC__ENTROPY_CODING_METHOD_PARTITIONED_RICE2_PARAMETER_LEN declared at file /usr/include/FLAC/format.h line 242 column 1
+WARNING: no definition for external symbol FLAC__ENTROPY_CODING_METHOD_PARTITIONED_RICE_RAW_LEN declared at file /usr/include/FLAC/format.h line 243 column 1
+WARNING: no definition for external symbol FLAC__ENTROPY_CODING_METHOD_PARTITIONED_RICE_ESCAPE_PARAMETER declared at file /usr/include/FLAC/format.h line 245 column 1
+WARNING: no definition for external symbol FLAC__ENTROPY_CODING_METHOD_PARTITIONED_RICE2_ESCAPE_PARAMETER declared at file /usr/include/FLAC/format.h line 247 column 1
+WARNING: no definition for external symbol FLAC__ENTROPY_CODING_METHOD_TYPE_LEN declared at file /usr/include/FLAC/format.h line 259 column 1
+WARNING: no definition for external symbol FLAC__SubframeTypeString declared at file /usr/include/FLAC/format.h line 276 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_LPC_QLP_COEFF_PRECISION_LEN declared at file /usr/include/FLAC/format.h line 345 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_LPC_QLP_SHIFT_LEN declared at file /usr/include/FLAC/format.h line 346 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_ZERO_PAD_LEN declared at file /usr/include/FLAC/format.h line 369 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_TYPE_LEN declared at file /usr/include/FLAC/format.h line 370 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_WASTED_BITS_FLAG_LEN declared at file /usr/include/FLAC/format.h line 371 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_TYPE_CONSTANT_BYTE_ALIGNED_MASK declared at file /usr/include/FLAC/format.h line 373 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_TYPE_VERBATIM_BYTE_ALIGNED_MASK declared at file /usr/include/FLAC/format.h line 374 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_TYPE_FIXED_BYTE_ALIGNED_MASK declared at file /usr/include/FLAC/format.h line 375 column 1
+WARNING: no definition for external symbol FLAC__SUBFRAME_TYPE_LPC_BYTE_ALIGNED_MASK declared at file /usr/include/FLAC/format.h line 376 column 1
+WARNING: no definition for external symbol FLAC__ChannelAssignmentString declared at file /usr/include/FLAC/format.h line 400 column 1
+WARNING: no definition for external symbol FLAC__FrameNumberTypeString declared at file /usr/include/FLAC/format.h line 413 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_SYNC declared at file /usr/include/FLAC/format.h line 453 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_SYNC_LEN declared at file /usr/include/FLAC/format.h line 454 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_RESERVED_LEN declared at file /usr/include/FLAC/format.h line 455 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_BLOCKING_STRATEGY_LEN declared at file /usr/include/FLAC/format.h line 456 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_BLOCK_SIZE_LEN declared at file /usr/include/FLAC/format.h line 457 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_SAMPLE_RATE_LEN declared at file /usr/include/FLAC/format.h line 458 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_CHANNEL_ASSIGNMENT_LEN declared at file /usr/include/FLAC/format.h line 459 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_BITS_PER_SAMPLE_LEN declared at file /usr/include/FLAC/format.h line 460 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_ZERO_PAD_LEN declared at file /usr/include/FLAC/format.h line 461 column 1
+WARNING: no definition for external symbol FLAC__FRAME_HEADER_CRC_LEN declared at file /usr/include/FLAC/format.h line 462 column 1
+WARNING: no definition for external symbol FLAC__FRAME_FOOTER_CRC_LEN declared at file /usr/include/FLAC/format.h line 475 column 1
+WARNING: no definition for external symbol FLAC__MetadataTypeString declared at file /usr/include/FLAC/format.h line 531 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_MIN_BLOCK_SIZE_LEN declared at file /usr/include/FLAC/format.h line 546 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_MAX_BLOCK_SIZE_LEN declared at file /usr/include/FLAC/format.h line 547 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_MIN_FRAME_SIZE_LEN declared at file /usr/include/FLAC/format.h line 548 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_MAX_FRAME_SIZE_LEN declared at file /usr/include/FLAC/format.h line 549 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_SAMPLE_RATE_LEN declared at file /usr/include/FLAC/format.h line 550 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_CHANNELS_LEN declared at file /usr/include/FLAC/format.h line 551 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_BITS_PER_SAMPLE_LEN declared at file /usr/include/FLAC/format.h line 552 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_TOTAL_SAMPLES_LEN declared at file /usr/include/FLAC/format.h line 553 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_STREAMINFO_MD5SUM_LEN declared at file /usr/include/FLAC/format.h line 554 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_APPLICATION_ID_LEN declared at file /usr/include/FLAC/format.h line 577 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_SEEKPOINT_SAMPLE_NUMBER_LEN declared at file /usr/include/FLAC/format.h line 593 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_SEEKPOINT_STREAM_OFFSET_LEN declared at file /usr/include/FLAC/format.h line 594 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_SEEKPOINT_FRAME_SAMPLES_LEN declared at file /usr/include/FLAC/format.h line 595 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_SEEKPOINT_PLACEHOLDER declared at file /usr/include/FLAC/format.h line 604 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_VORBIS_COMMENT_ENTRY_LENGTH_LEN declared at file /usr/include/FLAC/format.h line 636 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_VORBIS_COMMENT_NUM_COMMENTS_LEN declared at file /usr/include/FLAC/format.h line 647 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_INDEX_OFFSET_LEN declared at file /usr/include/FLAC/format.h line 664 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_INDEX_NUMBER_LEN declared at file /usr/include/FLAC/format.h line 665 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_INDEX_RESERVED_LEN declared at file /usr/include/FLAC/format.h line 666 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_TRACK_OFFSET_LEN declared at file /usr/include/FLAC/format.h line 697 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_TRACK_NUMBER_LEN declared at file /usr/include/FLAC/format.h line 698 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_TRACK_ISRC_LEN declared at file /usr/include/FLAC/format.h line 699 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_TRACK_TYPE_LEN declared at file /usr/include/FLAC/format.h line 700 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_TRACK_PRE_EMPHASIS_LEN declared at file /usr/include/FLAC/format.h line 701 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_TRACK_RESERVED_LEN declared at file /usr/include/FLAC/format.h line 702 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_TRACK_NUM_INDICES_LEN declared at file /usr/include/FLAC/format.h line 703 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_MEDIA_CATALOG_NUMBER_LEN declared at file /usr/include/FLAC/format.h line 731 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_LEAD_IN_LEN declared at file /usr/include/FLAC/format.h line 732 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_IS_CD_LEN declared at file /usr/include/FLAC/format.h line 733 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_RESERVED_LEN declared at file /usr/include/FLAC/format.h line 734 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_CUESHEET_NUM_TRACKS_LEN declared at file /usr/include/FLAC/format.h line 735 column 1
+WARNING: no definition for external symbol FLAC__StreamMetadata_Picture_TypeString declared at file /usr/include/FLAC/format.h line 770 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_PICTURE_TYPE_LEN declared at file /usr/include/FLAC/format.h line 820 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_PICTURE_MIME_TYPE_LENGTH_LEN declared at file /usr/include/FLAC/format.h line 821 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_PICTURE_DESCRIPTION_LENGTH_LEN declared at file /usr/include/FLAC/format.h line 822 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_PICTURE_WIDTH_LEN declared at file /usr/include/FLAC/format.h line 823 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_PICTURE_HEIGHT_LEN declared at file /usr/include/FLAC/format.h line 824 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_PICTURE_DEPTH_LEN declared at file /usr/include/FLAC/format.h line 825 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_PICTURE_COLORS_LEN declared at file /usr/include/FLAC/format.h line 826 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_PICTURE_DATA_LENGTH_LEN declared at file /usr/include/FLAC/format.h line 827 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_IS_LAST_LEN declared at file /usr/include/FLAC/format.h line 867 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_TYPE_LEN declared at file /usr/include/FLAC/format.h line 868 column 1
+WARNING: no definition for external symbol FLAC__STREAM_METADATA_LENGTH_LEN declared at file /usr/include/FLAC/format.h line 869 column 1
+WARNING: no definition for external symbol FLAC__StreamDecoderStateString declared at file /usr/include/FLAC/stream_decoder.h line 259 column 1
+WARNING: no definition for external symbol FLAC__StreamDecoderInitStatusString declared at file /usr/include/FLAC/stream_decoder.h line 297 column 1
+WARNING: no definition for external symbol FLAC__StreamDecoderReadStatusString declared at file /usr/include/FLAC/stream_decoder.h line 333 column 1
+WARNING: no definition for external symbol FLAC__StreamDecoderSeekStatusString declared at file /usr/include/FLAC/stream_decoder.h line 356 column 1
+WARNING: no definition for external symbol FLAC__StreamDecoderTellStatusString declared at file /usr/include/FLAC/stream_decoder.h line 379 column 1
+WARNING: no definition for external symbol FLAC__StreamDecoderLengthStatusString declared at file /usr/include/FLAC/stream_decoder.h line 402 column 1
+WARNING: no definition for external symbol FLAC__StreamDecoderWriteStatusString declared at file /usr/include/FLAC/stream_decoder.h line 422 column 1
+WARNING: no definition for external symbol FLAC__StreamDecoderErrorStatusString declared at file /usr/include/FLAC/stream_decoder.h line 480 column 1
+WARNING: no definition for external symbol FLAC__StreamEncoderStateString declared at file /usr/include/FLAC/stream_encoder.h line 288 column 1
+WARNING: no definition for external symbol FLAC__StreamEncoderInitStatusString declared at file /usr/include/FLAC/stream_encoder.h line 362 column 1
+WARNING: no definition for external symbol FLAC__StreamEncoderReadStatusString declared at file /usr/include/FLAC/stream_encoder.h line 388 column 1
+WARNING: no definition for external symbol FLAC__StreamEncoderWriteStatusString declared at file /usr/include/FLAC/stream_encoder.h line 408 column 1
+WARNING: no definition for external symbol FLAC__StreamEncoderSeekStatusString declared at file /usr/include/FLAC/stream_encoder.h line 431 column 1
+WARNING: no definition for external symbol FLAC__StreamEncoderTellStatusString declared at file /usr/include/FLAC/stream_encoder.h line 454 column 1
+WARNING: no definition for external symbol FLAC__Metadata_SimpleIteratorStatusString declared at file /usr/include/FLAC/metadata.h line 366 column 1
+WARNING: no definition for external symbol FLAC__Metadata_ChainStatusString declared at file /usr/include/FLAC/metadata.h line 801 column 1
+WARNING: no definition for external symbol errno declared at file /esbmc-vfs/libc/library/stdlib.c line 13 column 1
+Generating GOTO Program
+GOTO program creation time: 0.552s
+GOTO program processing time: 0.023s
+Starting Bounded Model Checking
+WARNING: no body for function psf_fseek
+WARNING: no body for function FLAC__stream_decoder_delete
+WARNING: no body for function FLAC__stream_decoder_new
+WARNING: no body for function FLAC__stream_decoder_set_metadata_respond_all
+WARNING: no body for function FLAC__stream_decoder_init_stream
+WARNING: no body for function FLAC__stream_decoder_process_until_end_of_metadata
+WARNING: no body for function psf_log_printf
+WARNING: no body for function FLAC__stream_decoder_get_decode_position
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_fseek
+WARNING: no body for function FLAC__stream_encoder_delete
+WARNING: no body for function FLAC__stream_encoder_new
+WARNING: no body for function FLAC__stream_encoder_set_channels
+WARNING: no body for function psf_log_printf
+WARNING: no body for function FLAC__stream_encoder_set_sample_rate
+WARNING: no body for function psf_log_printf
+WARNING: no body for function FLAC__stream_encoder_set_bits_per_sample
+WARNING: no body for function psf_log_printf
+WARNING: no body for function FLAC__stream_encoder_set_compression_level
+WARNING: no body for function psf_log_printf
+Symex completed in: 0.009s (498 assignments)
+Caching time: 0.000s (removed 31 assertions)
+Slicing time: 0.001s (removed 356 assignments)
+Generated 102 VCC(s), 53 remaining after simplification (111 assignments)
+No solver specified; defaulting to bitwuzla
+Slicing time: 0.000s (removed 58 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /esbmc-vfs/libc/library/libm/musl/exp2f_data.c line 12 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 52 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalidated dynamic object at file /esbmc-vfs/libc/library/string.c line 360 column 3 function memset' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 54 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim ' dereference failure: NULL pointer at file /esbmc-vfs/libc/library/string.c line 360 column 3 function memset' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 58 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 668 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 668 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 668 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 52 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalidated dynamic object at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 671 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 52 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: array bounds violated: heap object at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 671 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 54 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: NULL pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 671 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 667 column 2 function flac_open thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)0
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 671 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 671 column 2 function flac_open
+  dereference failure: NULL pointer
+  CWE: CWE-476
+
+Slicing time: 0.000s (removed 54 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 673 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 673 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 673 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 53 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 676 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 676 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 676 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 824 column 2 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 824 column 2 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 824 column 2 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 825 column 3 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 825 column 3 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 825 column 3 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 56 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 826 column 20 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 826 column 20 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 826 column 20 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 51 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 826 column 2 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 826 column 2 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 826 column 2 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 829 column 2 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 829 column 2 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 829 column 2 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 50 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 831 column 6 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 831 column 6 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 831 column 6 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 48 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 834 column 2 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 834 column 2 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 834 column 2 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 48 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 838 column 2 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 838 column 2 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 838 column 2 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 841 column 3 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 821 column 3 function flac_read_header thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 841 column 3 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 841 column 3 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 52 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 842 column 3 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 842 column 3 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 842 column 3 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 48 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 845 column 2 function flac_read_header' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 845 column 2 function flac_read_header thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 845 column 2 function flac_read_header
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 683 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 683 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 683 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 684 column 4 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 684 column 4 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 684 column 4 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 687 column 3 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 687 column 3 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 687 column 3 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 688 column 3 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 688 column 3 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 688 column 3 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 47 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 690 column 3 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.005s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 690 column 3 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 690 column 3 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 42 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 42 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 768 column 2 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 768 column 2 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 768 column 2 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 41 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 769 column 4 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 769 column 4 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 769 column 4 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 41 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 775 column 2 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 775 column 2 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 775 column 2 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 41 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 791 column 2 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 791 column 2 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 791 column 2 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 40 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 792 column 3 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 792 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 792 column 3 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 793 column 20 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 793 column 20 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 793 column 20 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 41 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 793 column 2 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 793 column 2 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 793 column 2 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 40 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 796 column 8 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 796 column 8 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 796 column 8 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 38 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 797 column 4 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 797 column 4 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 797 column 4 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 38 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 801 column 8 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 801 column 8 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 801 column 8 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 36 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 802 column 4 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 802 column 4 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 802 column 4 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 36 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 806 column 8 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 806 column 8 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 806 column 8 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 34 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 811 column 8 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 811 column 8 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 811 column 8 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 32 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 812 column 4 function flac_enc_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 760 column 3 function flac_enc_init thread 0
+----------------------------------------------------
+  pflac = ( struct __anon_typedef_FLAC_PRIVATE_at_/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1_0_28/src/flac_c__53_9 *)(invalid-object)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 812 column 4 function flac_enc_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 812 column 4 function flac_enc_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 30 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 699 column 3 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 699 column 3 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 699 column 3 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 30 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 702 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 702 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 702 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 30 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 703 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 703 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 703 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 30 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 705 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 705 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 705 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 30 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 706 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 706 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 706 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 30 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 707 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 707 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 707 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 30 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 709 column 2 function flac_open' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 709 column 2 function flac_open thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 709 column 2 function flac_open
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 21 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 885 column 2 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 885 column 2 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 885 column 2 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 20 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 888 column 2 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 888 column 2 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 888 column 2 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 889 column 4 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 889 column 4 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 889 column 4 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.001s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 890 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 890 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 890 column 3 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 891 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 891 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 891 column 3 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 892 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 892 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 892 column 3 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 20 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 895 column 2 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 895 column 2 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 895 column 2 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 896 column 4 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 896 column 4 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 896 column 4 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 897 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 897 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 897 column 3 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 898 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 898 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 898 column 3 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 899 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 899 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 899 column 3 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 20 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 902 column 2 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 902 column 2 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 902 column 2 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 19 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  (_Bool)psf->dataend => !overflow("-", psf->dataend, psf->dataoffset)
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 677 column 17 function flac_open thread 0
+----------------------------------------------------
+  error = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 3 (00000000 00000000 00000000 00000011)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  (_Bool)psf->dataend => !overflow("-", psf->dataend, psf->dataoffset)
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 677 column 17 function flac_open thread 0
+----------------------------------------------------
+  error = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 3 (00000000 00000000 00000000 00000011)
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 903 column 3 function flac_init
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  !(_Bool)psf->dataend => !overflow("-", psf->filelength, psf->dataoffset)
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 905 column 3 function flac_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 681 column 2 function flac_open thread 0
+----------------------------------------------------
+  subformat = 1 (00000000 00000000 00000000 00000001)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 905 column 3 function flac_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c line 905 column 3 function flac_init
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+BMC program time: 0.375s
+
+** Results:
+/esbmc-vfs/libc/library/libm/musl/__rem_pio2f.c
+  PASSED       [global.arithmetic-overflow.1]                     line  36  arithmetic overflow on floating-point ieee_div
+/esbmc-vfs/libc/library/libm/musl/cosf.c
+  PASSED       [global.arithmetic-overflow.2]                     line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)2) || !(isinf(IEEE_MUL((double)2, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.3]                     line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)1) || !(isinf(IEEE_MUL((double)1, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.4]                     line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)4) || !(isinf(IEEE_MUL((double)4, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.5]                     line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)3) || !(isinf(IEEE_MUL((double)3, 1.570796e+0)))]
+/esbmc-vfs/libc/library/libm/musl/exp2f_data.c
+  PASSED       [global.arithmetic-overflow.6]                     line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(6.755399e+15, (double)32)))]
+  PASSED       [global.arithmetic-overflow.7]                     line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(5.550362e-2, (double)32)))]
+  PASSED       [global.arithmetic-overflow.8]                     line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(5.550362e-2, (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.9]                     line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.10]                    line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(2.402285e-1, (double)32)))]
+  PASSED       [global.arithmetic-overflow.11]                    line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(2.402285e-1, (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(2.402285e-1, (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.12]                    line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(6.931472e-1, (double)32)))]
+  PASSED       [global.arithmetic-overflow.13]                    line  12  arithmetic overflow on floating-point ieee_mul
+  PASSED       [global.arithmetic-overflow.14]                    line  12  arithmetic overflow on shl
+/esbmc-vfs/libc/library/libm/musl/sinf.c
+  PASSED       [global.arithmetic-overflow.15]                    line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)1) || !(isinf(IEEE_MUL((double)1, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.16]                    line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)2) || !(isinf(IEEE_MUL((double)2, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.17]                    line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)3) || !(isinf(IEEE_MUL((double)3, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.18]                    line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)4) || !(isinf(IEEE_MUL((double)4, 1.570796e+0)))]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c, function flac_enc_init
+  FAILED       [flac_enc_init.invalid-pointer-dereference.1]      line 760  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.2]      line 768  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.3]      line 769  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.4]      line 775  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.5]      line 791  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.6]      line 792  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.7]      line 793  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.8]      line 793  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.9]      line 796  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.10]     line 797  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.11]     line 801  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.12]     line 802  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.13]     line 806  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.14]     line 811  dereference failure: invalid pointer
+  FAILED       [flac_enc_init.invalid-pointer-dereference.15]     line 812  dereference failure: invalid pointer
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c, function flac_init
+  FAILED       [flac_init.invalid-pointer-dereference.1]          line 885  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.2]          line 888  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.3]          line 889  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.4]          line 890  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.5]          line 891  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.6]          line 892  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.7]          line 895  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.8]          line 896  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.9]          line 897  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.10]         line 898  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.11]         line 899  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.12]         line 902  dereference failure: invalid pointer
+  FAILED       [flac_init.arithmetic-overflow.1]                  line 903  arithmetic overflow on sub [(_Bool)psf->dataend => !overflow("-", psf->dataend, psf->dataoffset)]
+  FAILED       [flac_init.arithmetic-overflow.2]                  line 903  arithmetic overflow on sub [!(_Bool)psf->dataend => !overflow("-", psf->filelength, psf->dataoffset)]
+  FAILED       [flac_init.invalid-pointer-dereference.13]         line 903  dereference failure: invalid pointer
+  FAILED       [flac_init.invalid-pointer-dereference.14]         line 905  dereference failure: invalid pointer
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c, function flac_open
+  FAILED       [flac_open.invalid-pointer-dereference.1]          line 668  dereference failure: invalid pointer
+  FAILED       [flac_open.null-pointer-dereference.1]             line 671  dereference failure: NULL pointer
+  PASSED       [flac_open.heap-array-bounds-violated.1]           line 671  dereference failure: array bounds violated: heap object
+  PASSED       [flac_open.invalidated-dynamic-object.1]           line 671  dereference failure: invalidated dynamic object
+  FAILED       [flac_open.invalid-pointer-dereference.2]          line 673  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.3]          line 676  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.4]          line 681  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.5]          line 683  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.6]          line 684  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.7]          line 687  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.8]          line 688  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.9]          line 690  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.10]         line 699  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.11]         line 702  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.12]         line 703  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.13]         line 705  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.14]         line 706  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.15]         line 707  dereference failure: invalid pointer
+  FAILED       [flac_open.invalid-pointer-dereference.16]         line 709  dereference failure: invalid pointer
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/flac.c, function flac_read_header
+  FAILED       [flac_read_header.invalid-pointer-dereference.1]   line 821  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.2]   line 824  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.3]   line 825  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.4]   line 826  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.5]   line 826  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.6]   line 829  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.7]   line 831  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.8]   line 834  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.9]   line 838  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.10]  line 841  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.11]  line 842  dereference failure: invalid pointer
+  FAILED       [flac_read_header.invalid-pointer-dereference.12]  line 845  dereference failure: invalid pointer
+/esbmc-vfs/libc/library/stdlib.c, function calloc
+  PASSED       [calloc.division-by-zero.1]                        line 112  division by zero
+/esbmc-vfs/libc/library/string.c, function memset
+  PASSED       [memset.null-pointer-dereference.1]                line 360  dereference failure: NULL pointer
+  PASSED       [memset.invalidated-dynamic-object.1]              line 360  dereference failure: invalidated dynamic object
+
+** 60 of 83 properties failed, 23 passed
+Solver: Bitwuzla 0.9.0 • Decision procedure total time: 0.127s • Avg: 0.001s/property
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

@@ -1,0 +1,1415 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c
+Converting
+WARNING: no definition for external symbol signgam declared at file /usr/include/math.h line 991 column 1
+WARNING: no definition for external symbol stdin declared at file /esbmc-vfs/libc/headers/stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file /esbmc-vfs/libc/headers/stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file /esbmc-vfs/libc/headers/stdio.h line 31 column 1
+WARNING: no definition for external symbol errno declared at file /esbmc-vfs/libc/library/stdlib.c line 13 column 1
+Generating GOTO Program
+GOTO program creation time: 0.475s
+GOTO program processing time: 0.022s
+Starting Bounded Model Checking
+Unwinding loop 100 iteration 1   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array
+Unwinding loop 100 iteration 2   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array
+Unwinding loop 100 iteration 3   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array
+Unwinding loop 100 iteration 4   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array
+Not unwinding loop 100 iteration 5   file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array
+Symex completed in: 0.028s (451 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.001s (removed 189 assignments)
+Generated 241 VCC(s), 224 remaining after simplification (262 assignments)
+No solver specified; defaulting to bitwuzla
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.014s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 81 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /esbmc-vfs/libc/library/libm/musl/exp2f_data.c line 12 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  !overflow("-", count, 1)
+
+Slicing time: 0.000s (removed 25 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 349 column 4 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 349 column 4 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 349 column 4 function d2alaw_array
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 34 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 34 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 34 function d2alaw_array
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  isinf(normfact) || isinf(ptr[(signed long int)count]) || !(isinf(IEEE_MUL(normfact, ptr[(signed long int)count])))
+
+Slicing time: 0.000s (removed 26 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on floating-point ieee_mul at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 34 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.008s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 34 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 34 function d2alaw_array
+  arithmetic overflow on floating-point ieee_mul
+  CWE: CWE-190, CWE-191
+  isinf(normfact) || isinf(ptr[(signed long int)count]) || !(isinf(IEEE_MUL(normfact, ptr[(signed long int)count])))
+
+Slicing time: 0.000s (removed 25 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'floating-point conversion out of range of signedbv on typecast at file /esbmc-vfs/libc/library/libm/rint.c line 22 column 1 function lrint' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.012s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /esbmc-vfs/libc/library/libm/rint.c line 22 column 1 function lrint thread 0
+----------------------------------------------------
+Violated property:
+  file /esbmc-vfs/libc/library/libm/rint.c line 22 column 1 function lrint
+  floating-point conversion out of range of signedbv on typecast
+  nearbyint(f) >= -9.223372e+18 && nearbyint(f) < 9.223372e+18
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'array bounds violated: array `alaw_encode' lower bound at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.013s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array
+  array bounds violated: array `alaw_encode' lower bound
+  CWE: CWE-121, CWE-125, CWE-129, CWE-131, CWE-193, CWE-787
+  return_value$_lrint$1 >= 0
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'array bounds violated: array `alaw_encode' upper bound at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.010s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array
+  array bounds violated: array `alaw_encode' upper bound
+  CWE: CWE-121, CWE-125, CWE-129, CWE-131, CWE-193, CWE-787
+  return_value$_lrint$1 < 2049
+
+Slicing time: 0.000s (removed 26 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 350 column 4 function d2alaw_array
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 43 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 43 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 43 function d2alaw_array
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+  isinf(normfact) || isinf(ptr[(signed long int)count]) || !(isinf(IEEE_MUL(normfact, ptr[(signed long int)count])))
+
+Slicing time: 0.000s (removed 26 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on floating-point ieee_mul at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 43 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.007s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 43 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 43 function d2alaw_array
+  arithmetic overflow on floating-point ieee_mul
+  CWE: CWE-190, CWE-191
+  isinf(normfact) || isinf(ptr[(signed long int)count]) || !(isinf(IEEE_MUL(normfact, ptr[(signed long int)count])))
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on neg at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.009s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array
+  arithmetic overflow on neg
+  CWE: CWE-190, CWE-191
+  !overflow("unary-", return_value$_lrint$2)
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'array bounds violated: array `alaw_encode' lower bound at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.008s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array
+  array bounds violated: array `alaw_encode' lower bound
+  CWE: CWE-121, CWE-125, CWE-129, CWE-131, CWE-193, CWE-787
+  -return_value$_lrint$2 >= 0
+
+Slicing time: 0.000s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'array bounds violated: array `alaw_encode' upper bound at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.008s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 2147483647 (01111111 11111111 11111111 11111111)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array
+  array bounds violated: array `alaw_encode' upper bound
+  CWE: CWE-121, CWE-125, CWE-129, CWE-131, CWE-193, CWE-787
+  -return_value$_lrint$2 < 2049
+
+Slicing time: 0.000s (removed 26 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'dereference failure: invalid pointer at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.003s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 348 column 3 function d2alaw_array thread 0
+----------------------------------------------------
+  count = 0 (00000000 00000000 00000000 00000000)
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c line 352 column 4 function d2alaw_array
+  dereference failure: invalid pointer
+  CWE: CWE-416, CWE-822, CWE-824, CWE-908
+
+BMC program time: 0.640s
+
+** Results:
+/esbmc-vfs/libc/library/libm/musl/__rem_pio2f.c
+  PASSED       [global.arithmetic-overflow.1]                line  36  arithmetic overflow on floating-point ieee_div
+/esbmc-vfs/libc/library/libm/musl/cosf.c
+  PASSED       [global.arithmetic-overflow.2]                line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)2) || !(isinf(IEEE_MUL((double)2, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.3]                line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)1) || !(isinf(IEEE_MUL((double)1, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.4]                line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)4) || !(isinf(IEEE_MUL((double)4, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.5]                line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)3) || !(isinf(IEEE_MUL((double)3, 1.570796e+0)))]
+/esbmc-vfs/libc/library/libm/musl/exp2f_data.c
+  PASSED       [global.arithmetic-overflow.6]                line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(6.755399e+15, (double)32)))]
+  PASSED       [global.arithmetic-overflow.7]                line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(5.550362e-2, (double)32)))]
+  PASSED       [global.arithmetic-overflow.8]                line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(5.550362e-2, (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.9]                line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.10]               line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(2.402285e-1, (double)32)))]
+  PASSED       [global.arithmetic-overflow.11]               line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(2.402285e-1, (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(2.402285e-1, (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.12]               line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(6.931472e-1, (double)32)))]
+  PASSED       [global.arithmetic-overflow.13]               line  12  arithmetic overflow on floating-point ieee_mul
+  PASSED       [global.arithmetic-overflow.14]               line  12  arithmetic overflow on shl
+/esbmc-vfs/libc/library/libm/musl/sinf.c
+  PASSED       [global.arithmetic-overflow.15]               line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)1) || !(isinf(IEEE_MUL((double)1, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.16]               line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)2) || !(isinf(IEEE_MUL((double)2, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.17]               line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)3) || !(isinf(IEEE_MUL((double)3, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.18]               line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)4) || !(isinf(IEEE_MUL((double)4, 1.570796e+0)))]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c
+  PASSED       [global.arithmetic-overflow.19]               line  81  arithmetic overflow on neg [!overflow("unary-", 5504)]
+  PASSED       [global.arithmetic-overflow.20]               line  81  arithmetic overflow on neg [!overflow("unary-", 5248)]
+  PASSED       [global.arithmetic-overflow.21]               line  81  arithmetic overflow on neg [!overflow("unary-", 6016)]
+  PASSED       [global.arithmetic-overflow.22]               line  81  arithmetic overflow on neg [!overflow("unary-", 5760)]
+  PASSED       [global.arithmetic-overflow.23]               line  81  arithmetic overflow on neg [!overflow("unary-", 4480)]
+  PASSED       [global.arithmetic-overflow.24]               line  81  arithmetic overflow on neg [!overflow("unary-", 4224)]
+  PASSED       [global.arithmetic-overflow.25]               line  81  arithmetic overflow on neg [!overflow("unary-", 4992)]
+  PASSED       [global.arithmetic-overflow.26]               line  81  arithmetic overflow on neg [!overflow("unary-", 4736)]
+  PASSED       [global.arithmetic-overflow.27]               line  81  arithmetic overflow on neg [!overflow("unary-", 7552)]
+  PASSED       [global.arithmetic-overflow.28]               line  81  arithmetic overflow on neg [!overflow("unary-", 7296)]
+  PASSED       [global.arithmetic-overflow.29]               line  81  arithmetic overflow on neg [!overflow("unary-", 8064)]
+  PASSED       [global.arithmetic-overflow.30]               line  81  arithmetic overflow on neg [!overflow("unary-", 7808)]
+  PASSED       [global.arithmetic-overflow.31]               line  81  arithmetic overflow on neg [!overflow("unary-", 6528)]
+  PASSED       [global.arithmetic-overflow.32]               line  81  arithmetic overflow on neg [!overflow("unary-", 6272)]
+  PASSED       [global.arithmetic-overflow.33]               line  81  arithmetic overflow on neg [!overflow("unary-", 7040)]
+  PASSED       [global.arithmetic-overflow.34]               line  81  arithmetic overflow on neg [!overflow("unary-", 6784)]
+  PASSED       [global.arithmetic-overflow.35]               line  81  arithmetic overflow on neg [!overflow("unary-", 2752)]
+  PASSED       [global.arithmetic-overflow.36]               line  81  arithmetic overflow on neg [!overflow("unary-", 2624)]
+  PASSED       [global.arithmetic-overflow.37]               line  81  arithmetic overflow on neg [!overflow("unary-", 3008)]
+  PASSED       [global.arithmetic-overflow.38]               line  81  arithmetic overflow on neg [!overflow("unary-", 2880)]
+  PASSED       [global.arithmetic-overflow.39]               line  81  arithmetic overflow on neg [!overflow("unary-", 2240)]
+  PASSED       [global.arithmetic-overflow.40]               line  81  arithmetic overflow on neg [!overflow("unary-", 2112)]
+  PASSED       [global.arithmetic-overflow.41]               line  81  arithmetic overflow on neg [!overflow("unary-", 2496)]
+  PASSED       [global.arithmetic-overflow.42]               line  81  arithmetic overflow on neg [!overflow("unary-", 2368)]
+  PASSED       [global.arithmetic-overflow.43]               line  81  arithmetic overflow on neg [!overflow("unary-", 3776)]
+  PASSED       [global.arithmetic-overflow.44]               line  81  arithmetic overflow on neg [!overflow("unary-", 3648)]
+  PASSED       [global.arithmetic-overflow.45]               line  81  arithmetic overflow on neg [!overflow("unary-", 4032)]
+  PASSED       [global.arithmetic-overflow.46]               line  81  arithmetic overflow on neg [!overflow("unary-", 3904)]
+  PASSED       [global.arithmetic-overflow.47]               line  81  arithmetic overflow on neg [!overflow("unary-", 3264)]
+  PASSED       [global.arithmetic-overflow.48]               line  81  arithmetic overflow on neg [!overflow("unary-", 3136)]
+  PASSED       [global.arithmetic-overflow.49]               line  81  arithmetic overflow on neg [!overflow("unary-", 3520)]
+  PASSED       [global.arithmetic-overflow.50]               line  81  arithmetic overflow on neg [!overflow("unary-", 3392)]
+  PASSED       [global.arithmetic-overflow.51]               line  81  arithmetic overflow on neg [!overflow("unary-", 22016)]
+  PASSED       [global.arithmetic-overflow.52]               line  81  arithmetic overflow on neg [!overflow("unary-", 20992)]
+  PASSED       [global.arithmetic-overflow.53]               line  81  arithmetic overflow on neg [!overflow("unary-", 24064)]
+  PASSED       [global.arithmetic-overflow.54]               line  81  arithmetic overflow on neg [!overflow("unary-", 23040)]
+  PASSED       [global.arithmetic-overflow.55]               line  81  arithmetic overflow on neg [!overflow("unary-", 17920)]
+  PASSED       [global.arithmetic-overflow.56]               line  81  arithmetic overflow on neg [!overflow("unary-", 16896)]
+  PASSED       [global.arithmetic-overflow.57]               line  81  arithmetic overflow on neg [!overflow("unary-", 19968)]
+  PASSED       [global.arithmetic-overflow.58]               line  81  arithmetic overflow on neg [!overflow("unary-", 18944)]
+  PASSED       [global.arithmetic-overflow.59]               line  81  arithmetic overflow on neg [!overflow("unary-", 30208)]
+  PASSED       [global.arithmetic-overflow.60]               line  81  arithmetic overflow on neg [!overflow("unary-", 29184)]
+  PASSED       [global.arithmetic-overflow.61]               line  81  arithmetic overflow on neg [!overflow("unary-", 32256)]
+  PASSED       [global.arithmetic-overflow.62]               line  81  arithmetic overflow on neg [!overflow("unary-", 31232)]
+  PASSED       [global.arithmetic-overflow.63]               line  81  arithmetic overflow on neg [!overflow("unary-", 26112)]
+  PASSED       [global.arithmetic-overflow.64]               line  81  arithmetic overflow on neg [!overflow("unary-", 25088)]
+  PASSED       [global.arithmetic-overflow.65]               line  81  arithmetic overflow on neg [!overflow("unary-", 28160)]
+  PASSED       [global.arithmetic-overflow.66]               line  81  arithmetic overflow on neg [!overflow("unary-", 27136)]
+  PASSED       [global.arithmetic-overflow.67]               line  81  arithmetic overflow on neg [!overflow("unary-", 11008)]
+  PASSED       [global.arithmetic-overflow.68]               line  81  arithmetic overflow on neg [!overflow("unary-", 10496)]
+  PASSED       [global.arithmetic-overflow.69]               line  81  arithmetic overflow on neg [!overflow("unary-", 12032)]
+  PASSED       [global.arithmetic-overflow.70]               line  81  arithmetic overflow on neg [!overflow("unary-", 11520)]
+  PASSED       [global.arithmetic-overflow.71]               line  81  arithmetic overflow on neg [!overflow("unary-", 8960)]
+  PASSED       [global.arithmetic-overflow.72]               line  81  arithmetic overflow on neg [!overflow("unary-", 8448)]
+  PASSED       [global.arithmetic-overflow.73]               line  81  arithmetic overflow on neg [!overflow("unary-", 9984)]
+  PASSED       [global.arithmetic-overflow.74]               line  81  arithmetic overflow on neg [!overflow("unary-", 9472)]
+  PASSED       [global.arithmetic-overflow.75]               line  81  arithmetic overflow on neg [!overflow("unary-", 15104)]
+  PASSED       [global.arithmetic-overflow.76]               line  81  arithmetic overflow on neg [!overflow("unary-", 14592)]
+  PASSED       [global.arithmetic-overflow.77]               line  81  arithmetic overflow on neg [!overflow("unary-", 16128)]
+  PASSED       [global.arithmetic-overflow.78]               line  81  arithmetic overflow on neg [!overflow("unary-", 15616)]
+  PASSED       [global.arithmetic-overflow.79]               line  81  arithmetic overflow on neg [!overflow("unary-", 13056)]
+  PASSED       [global.arithmetic-overflow.80]               line  81  arithmetic overflow on neg [!overflow("unary-", 12544)]
+  PASSED       [global.arithmetic-overflow.81]               line  81  arithmetic overflow on neg [!overflow("unary-", 14080)]
+  PASSED       [global.arithmetic-overflow.82]               line  81  arithmetic overflow on neg [!overflow("unary-", 13568)]
+  PASSED       [global.arithmetic-overflow.83]               line  81  arithmetic overflow on neg [!overflow("unary-", 344)]
+  PASSED       [global.arithmetic-overflow.84]               line  81  arithmetic overflow on neg [!overflow("unary-", 328)]
+  PASSED       [global.arithmetic-overflow.85]               line  81  arithmetic overflow on neg [!overflow("unary-", 376)]
+  PASSED       [global.arithmetic-overflow.86]               line  81  arithmetic overflow on neg [!overflow("unary-", 360)]
+  PASSED       [global.arithmetic-overflow.87]               line  81  arithmetic overflow on neg [!overflow("unary-", 280)]
+  PASSED       [global.arithmetic-overflow.88]               line  81  arithmetic overflow on neg [!overflow("unary-", 264)]
+  PASSED       [global.arithmetic-overflow.89]               line  81  arithmetic overflow on neg [!overflow("unary-", 312)]
+  PASSED       [global.arithmetic-overflow.90]               line  81  arithmetic overflow on neg [!overflow("unary-", 296)]
+  PASSED       [global.arithmetic-overflow.91]               line  81  arithmetic overflow on neg [!overflow("unary-", 472)]
+  PASSED       [global.arithmetic-overflow.92]               line  81  arithmetic overflow on neg [!overflow("unary-", 456)]
+  PASSED       [global.arithmetic-overflow.93]               line  81  arithmetic overflow on neg [!overflow("unary-", 504)]
+  PASSED       [global.arithmetic-overflow.94]               line  81  arithmetic overflow on neg [!overflow("unary-", 488)]
+  PASSED       [global.arithmetic-overflow.95]               line  81  arithmetic overflow on neg [!overflow("unary-", 408)]
+  PASSED       [global.arithmetic-overflow.96]               line  81  arithmetic overflow on neg [!overflow("unary-", 392)]
+  PASSED       [global.arithmetic-overflow.97]               line  81  arithmetic overflow on neg [!overflow("unary-", 440)]
+  PASSED       [global.arithmetic-overflow.98]               line  81  arithmetic overflow on neg [!overflow("unary-", 424)]
+  PASSED       [global.arithmetic-overflow.99]               line  81  arithmetic overflow on neg [!overflow("unary-", 88)]
+  PASSED       [global.arithmetic-overflow.100]              line  81  arithmetic overflow on neg [!overflow("unary-", 72)]
+  PASSED       [global.arithmetic-overflow.101]              line  81  arithmetic overflow on neg [!overflow("unary-", 120)]
+  PASSED       [global.arithmetic-overflow.102]              line  81  arithmetic overflow on neg [!overflow("unary-", 104)]
+  PASSED       [global.arithmetic-overflow.103]              line  81  arithmetic overflow on neg [!overflow("unary-", 24)]
+  PASSED       [global.arithmetic-overflow.104]              line  81  arithmetic overflow on neg [!overflow("unary-", 8)]
+  PASSED       [global.arithmetic-overflow.105]              line  81  arithmetic overflow on neg [!overflow("unary-", 56)]
+  PASSED       [global.arithmetic-overflow.106]              line  81  arithmetic overflow on neg [!overflow("unary-", 40)]
+  PASSED       [global.arithmetic-overflow.107]              line  81  arithmetic overflow on neg [!overflow("unary-", 216)]
+  PASSED       [global.arithmetic-overflow.108]              line  81  arithmetic overflow on neg [!overflow("unary-", 200)]
+  PASSED       [global.arithmetic-overflow.109]              line  81  arithmetic overflow on neg [!overflow("unary-", 248)]
+  PASSED       [global.arithmetic-overflow.110]              line  81  arithmetic overflow on neg [!overflow("unary-", 232)]
+  PASSED       [global.arithmetic-overflow.111]              line  81  arithmetic overflow on neg [!overflow("unary-", 152)]
+  PASSED       [global.arithmetic-overflow.112]              line  81  arithmetic overflow on neg [!overflow("unary-", 136)]
+  PASSED       [global.arithmetic-overflow.113]              line  81  arithmetic overflow on neg [!overflow("unary-", 184)]
+  PASSED       [global.arithmetic-overflow.114]              line  81  arithmetic overflow on neg [!overflow("unary-", 168)]
+  PASSED       [global.arithmetic-overflow.115]              line  81  arithmetic overflow on neg [!overflow("unary-", 1376)]
+  PASSED       [global.arithmetic-overflow.116]              line  81  arithmetic overflow on neg [!overflow("unary-", 1312)]
+  PASSED       [global.arithmetic-overflow.117]              line  81  arithmetic overflow on neg [!overflow("unary-", 1504)]
+  PASSED       [global.arithmetic-overflow.118]              line  81  arithmetic overflow on neg [!overflow("unary-", 1440)]
+  PASSED       [global.arithmetic-overflow.119]              line  81  arithmetic overflow on neg [!overflow("unary-", 1120)]
+  PASSED       [global.arithmetic-overflow.120]              line  81  arithmetic overflow on neg [!overflow("unary-", 1056)]
+  PASSED       [global.arithmetic-overflow.121]              line  81  arithmetic overflow on neg [!overflow("unary-", 1248)]
+  PASSED       [global.arithmetic-overflow.122]              line  81  arithmetic overflow on neg [!overflow("unary-", 1184)]
+  PASSED       [global.arithmetic-overflow.123]              line  81  arithmetic overflow on neg [!overflow("unary-", 1888)]
+  PASSED       [global.arithmetic-overflow.124]              line  81  arithmetic overflow on neg [!overflow("unary-", 1824)]
+  PASSED       [global.arithmetic-overflow.125]              line  81  arithmetic overflow on neg [!overflow("unary-", 2016)]
+  PASSED       [global.arithmetic-overflow.126]              line  81  arithmetic overflow on neg [!overflow("unary-", 1952)]
+  PASSED       [global.arithmetic-overflow.127]              line  81  arithmetic overflow on neg [!overflow("unary-", 1632)]
+  PASSED       [global.arithmetic-overflow.128]              line  81  arithmetic overflow on neg [!overflow("unary-", 1568)]
+  PASSED       [global.arithmetic-overflow.129]              line  81  arithmetic overflow on neg [!overflow("unary-", 1760)]
+  PASSED       [global.arithmetic-overflow.130]              line  81  arithmetic overflow on neg [!overflow("unary-", 1696)]
+  PASSED       [global.arithmetic-overflow.131]              line  81  arithmetic overflow on neg [!overflow("unary-", 688)]
+  PASSED       [global.arithmetic-overflow.132]              line  81  arithmetic overflow on neg [!overflow("unary-", 656)]
+  PASSED       [global.arithmetic-overflow.133]              line  81  arithmetic overflow on neg [!overflow("unary-", 752)]
+  PASSED       [global.arithmetic-overflow.134]              line  81  arithmetic overflow on neg [!overflow("unary-", 720)]
+  PASSED       [global.arithmetic-overflow.135]              line  81  arithmetic overflow on neg [!overflow("unary-", 560)]
+  PASSED       [global.arithmetic-overflow.136]              line  81  arithmetic overflow on neg [!overflow("unary-", 528)]
+  PASSED       [global.arithmetic-overflow.137]              line  81  arithmetic overflow on neg [!overflow("unary-", 624)]
+  PASSED       [global.arithmetic-overflow.138]              line  81  arithmetic overflow on neg [!overflow("unary-", 592)]
+  PASSED       [global.arithmetic-overflow.139]              line  81  arithmetic overflow on neg [!overflow("unary-", 944)]
+  PASSED       [global.arithmetic-overflow.140]              line  81  arithmetic overflow on neg [!overflow("unary-", 912)]
+  PASSED       [global.arithmetic-overflow.141]              line  81  arithmetic overflow on neg [!overflow("unary-", 1008)]
+  PASSED       [global.arithmetic-overflow.142]              line  81  arithmetic overflow on neg [!overflow("unary-", 976)]
+  PASSED       [global.arithmetic-overflow.143]              line  81  arithmetic overflow on neg [!overflow("unary-", 816)]
+  PASSED       [global.arithmetic-overflow.144]              line  81  arithmetic overflow on neg [!overflow("unary-", 784)]
+  PASSED       [global.arithmetic-overflow.145]              line  81  arithmetic overflow on neg [!overflow("unary-", 880)]
+  PASSED       [global.arithmetic-overflow.146]              line  81  arithmetic overflow on neg [!overflow("unary-", 848)]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/alaw.c, function d2alaw_array
+  FAILED       [d2alaw_array.arithmetic-overflow.1]          line 348  arithmetic overflow on sub
+  FAILED       [d2alaw_array.invalid-pointer-dereference.1]  line 349  dereference failure: invalid pointer
+  FAILED       [d2alaw_array.array-bounds-violated.1]        line 350  array bounds violated: array `alaw_encode' lower bound
+  FAILED       [d2alaw_array.array-bounds-violated.2]        line 350  array bounds violated: array `alaw_encode' upper bound
+  FAILED       [d2alaw_array.invalid-pointer-dereference.2]  line 350  dereference failure: invalid pointer
+  FAILED       [d2alaw_array.arithmetic-overflow.2]          line 350  arithmetic overflow on floating-point ieee_mul
+  FAILED       [d2alaw_array.invalid-pointer-dereference.3]  line 350  dereference failure: invalid pointer
+  FAILED       [d2alaw_array.arithmetic-overflow.3]          line 352  arithmetic overflow on neg
+  FAILED       [d2alaw_array.array-bounds-violated.3]        line 352  array bounds violated: array `alaw_encode' lower bound
+  FAILED       [d2alaw_array.array-bounds-violated.4]        line 352  array bounds violated: array `alaw_encode' upper bound
+  FAILED       [d2alaw_array.invalid-pointer-dereference.4]  line 352  dereference failure: invalid pointer
+  FAILED       [d2alaw_array.arithmetic-overflow.4]          line 352  arithmetic overflow on floating-point ieee_mul
+  FAILED       [d2alaw_array.invalid-pointer-dereference.5]  line 352  dereference failure: invalid pointer
+/esbmc-vfs/libc/library/libm/rint.c, function lrint
+  FAILED       [lrint.assertion.1]                           line  22  floating-point conversion out of range of signedbv on typecast
+
+** 14 of 160 properties failed, 146 passed
+Solver: Bitwuzla 0.9.0 • Decision procedure total time: 0.493s • Avg: 0.003s/property
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

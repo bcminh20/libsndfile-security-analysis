@@ -41,7 +41,7 @@
 #define HAVE_ENDIAN_H 1
 
 /* Will be set to 1 if flac, ogg and vorbis are available. */
-#define HAVE_EXTERNAL_XIPH_LIBS 0
+#define HAVE_EXTERNAL_XIPH_LIBS 1
 
 /* Define to 1 if you have the `floor' function. */
 #define HAVE_FLOOR 1

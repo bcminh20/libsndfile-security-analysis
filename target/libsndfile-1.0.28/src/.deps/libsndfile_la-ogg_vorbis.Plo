@@ -102,7 +102,14 @@ libsndfile_la-ogg_vorbis.lo: \
   /usr/include/x86_64-linux-gnu/bits/waitstatus.h /usr/include/alloca.h \
   /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h \
   /usr/include/x86_64-linux-gnu/bits/types/once_flag.h \
-  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/ogg/ogg.h \
+  /usr/lib/llvm-21/lib/clang/21/include/__stddef_header_macro.h \
+  /usr/lib/llvm-21/lib/clang/21/include/__stddef_ptrdiff_t.h \
+  /usr/lib/llvm-21/lib/clang/21/include/__stddef_max_align_t.h \
+  /usr/lib/llvm-21/lib/clang/21/include/__stddef_offsetof.h \
+  /usr/include/ogg/os_types.h /usr/include/ogg/config_types.h \
+  /usr/include/vorbis/codec.h /usr/include/vorbis/vorbisenc.h ogg.h
 /usr/lib/llvm-21/lib/clang/21/share/asan_ignorelist.txt:
 sfconfig.h:
 config.h:
@@ -228,3 +235,13 @@ common.h:
 /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h:
 /usr/include/x86_64-linux-gnu/bits/types/once_flag.h:
 /usr/include/x86_64-linux-gnu/bits/stdlib-float.h:
+/usr/include/ogg/ogg.h:
+/usr/lib/llvm-21/lib/clang/21/include/__stddef_header_macro.h:
+/usr/lib/llvm-21/lib/clang/21/include/__stddef_ptrdiff_t.h:
+/usr/lib/llvm-21/lib/clang/21/include/__stddef_max_align_t.h:
+/usr/lib/llvm-21/lib/clang/21/include/__stddef_offsetof.h:
+/usr/include/ogg/os_types.h:
+/usr/include/ogg/config_types.h:
+/usr/include/vorbis/codec.h:
+/usr/include/vorbis/vorbisenc.h:
+ogg.h:

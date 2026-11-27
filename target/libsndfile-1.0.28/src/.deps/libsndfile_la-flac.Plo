@@ -89,7 +89,12 @@ libsndfile_la-flac.lo: \
   /usr/lib/llvm-21/lib/clang/21/include/stdint.h /usr/include/stdint.h \
   /usr/include/x86_64-linux-gnu/bits/wchar.h \
   /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
-  /usr/include/x86_64-linux-gnu/bits/stdint-least.h common.h
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h common.h \
+  /usr/include/FLAC/stream_decoder.h /usr/include/FLAC/export.h \
+  /usr/include/FLAC/format.h /usr/include/FLAC/ordinals.h \
+  /usr/lib/llvm-21/lib/clang/21/include/stdbool.h \
+  /usr/include/FLAC/stream_encoder.h /usr/include/FLAC/metadata.h \
+  /usr/include/FLAC/callback.h
 /usr/lib/llvm-21/lib/clang/21/share/asan_ignorelist.txt:
 sfconfig.h:
 config.h:
@@ -198,3 +203,11 @@ sndfile.h:
 /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h:
 /usr/include/x86_64-linux-gnu/bits/stdint-least.h:
 common.h:
+/usr/include/FLAC/stream_decoder.h:
+/usr/include/FLAC/export.h:
+/usr/include/FLAC/format.h:
+/usr/include/FLAC/ordinals.h:
+/usr/lib/llvm-21/lib/clang/21/include/stdbool.h:
+/usr/include/FLAC/stream_encoder.h:
+/usr/include/FLAC/metadata.h:
+/usr/include/FLAC/callback.h:
