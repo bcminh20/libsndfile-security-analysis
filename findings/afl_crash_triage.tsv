@@ -1,0 +1,57 @@
+input	unique_bug	function	asan_manifestation	location
+main_id-000000,sig-06,src-001254,time-2445747,execs-982906,op-havoc,rep-3	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000001,sig-06,src-001254,time-2958724,execs-1183390,op-havoc,rep-2	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000002,sig-06,src-001254,time-4314031,execs-1745350,op-havoc,rep-16	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000003,sig-06,src-001365,time-4851849,execs-1972329,op-quick,pos-20,val-+2	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000004,sig-06,src-001365,time-5185479,execs-2108394,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000005,sig-06,src-001365,time-6295305,execs-2546104,op-havoc,rep-1	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000006,sig-06,src-001365,time-6462697,execs-2613553,op-havoc,rep-9	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000007,sig-06,src-001365,time-6774048,execs-2731765,op-havoc,rep-11	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000008,sig-06,src-001458,time-9669380,execs-3889478,op-quick,pos-190,val-+26	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000009,sig-06,src-001458,time-9669634,execs-3889549,op-havoc,rep-2	U1-null-read-variant	flac_buffer_copy	SEGV READ 0x4	flac.c:267
+main_id-000010,sig-06,src-001458,time-9669782,execs-3889587,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000011,sig-06,src-001459,time-9671768,execs-3890116,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000012,sig-06,src-001463,time-12140190,execs-4828228,op-havoc,rep-2	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000013,sig-06,src-001463,time-24146901,execs-9581222,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000014,sig-06,src-001679,time-25509875,execs-10120960,op-havoc,rep-7	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+main_id-000015,sig-06,src-001835,time-39070640,execs-15457279,op-havoc,rep-2	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000000,sig-06,src-001061,time-2299037,execs-881156,op-havoc,rep-3	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000001,sig-06,src-001075,time-2395026,execs-917124,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000002,sig-06,src-001076,time-3128554,execs-1192932,op-havoc,rep-3	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000003,sig-06,src-001358,time-4635450,execs-1809409,op-havoc,rep-5	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000004,sig-06,src-001358,time-4635863,execs-1809559,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000005,sig-06,src-001358,time-4636590,execs-1809824,op-havoc,rep-8	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000006,sig-06,src-001358,time-7380088,execs-2929085,op-havoc,rep-6	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000007,sig-06,src-001409,time-7547085,execs-2997897,op-havoc,rep-8	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000008,sig-06,src-001358,time-9254479,execs-3693230,op-havoc,rep-1	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000009,sig-06,src-001358,time-9613250,execs-3840973,op-havoc,rep-4	U1-null-read-variant	flac_buffer_copy	SEGV READ 0x4	flac.c:267
+s1_id-000010,sig-06,src-001479,time-9879773,execs-3949350,op-havoc,rep-8	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000011,sig-06,src-001358,time-10521999,execs-4215244,op-havoc,rep-3	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000012,sig-06,src-001358,time-14583020,execs-5830844,op-havoc,rep-5	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000013,sig-06,src-001358,time-16226428,execs-6512392,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s1_id-000014,sig-06,src-001856,time-49252730,execs-19786125,op-havoc,rep-3	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000000,sig-06,src-001230,time-2598451,execs-1007621,op-havoc,rep-3	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000001,sig-06,src-001230,time-4006114,execs-1533183,op-havoc,rep-16	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000002,sig-06,src-001345,time-4900958,execs-1917765,op-havoc,rep-2	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000003,sig-06,src-001345,time-6666311,execs-2643710,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000004,sig-06,src-001345,time-9131053,execs-3661356,op-havoc,rep-2	U1-null-read-variant	flac_buffer_copy	SEGV READ 0x4	flac.c:267
+s2_id-000005,sig-06,src-001438,time-10053133,execs-4043374,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000006,sig-06,src-001458,time-11007515,execs-4408300,op-havoc,rep-13	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000007,sig-06,src-001345,time-14073360,execs-5655332,op-havoc,rep-8	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000008,sig-06,src-001230,time-30680023,execs-12347273,op-havoc,rep-8	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000009,sig-06,src-001131,time-36128632,execs-14490323,op-havoc,rep-2	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s2_id-000010,sig-06,src-001823,time-41061034,execs-16505576,op-havoc,rep-2	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000000,sig-06,src-001203,time-3129431,execs-1171053,op-havoc,rep-7	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000001,sig-06,src-001203,time-3140674,execs-1174933,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000002,sig-06,src-001203,time-4812980,execs-1874554,op-havoc,rep-7	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000003,sig-06,src-001322,time-4866426,execs-1896505,op-havoc,rep-3	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000004,sig-06,src-001203,time-4967629,execs-1931753,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000005,sig-06,src-001203,time-5693940,execs-2222667,op-havoc,rep-9	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000006,sig-06,src-001322,time-7728523,execs-3052079,op-havoc,rep-2	U1-null-read-variant	flac_buffer_copy	SEGV READ 0x4	flac.c:267
+s3_id-000007,sig-06,src-001322,time-8205480,execs-3248323,op-havoc,rep-1	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000008,sig-06,src-001405,time-9394242,execs-3726525,op-havoc,rep-1	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000009,sig-06,src-001405,time-9410681,execs-3732906,op-havoc,rep-5	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000010,sig-06,src-001322,time-9596101,execs-3808597,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000011,sig-06,src-001407,time-9860455,execs-3916832,op-havoc,rep-13	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000012,sig-06,src-001322,time-31277822,execs-12476128,op-havoc,rep-4	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
+s3_id-000013,sig-06,src-001791,time-42044006,execs-16786546,op-havoc,rep-21	U1-heap-read	flac_buffer_copy	heap-buffer-overflow READ	flac.c:267
