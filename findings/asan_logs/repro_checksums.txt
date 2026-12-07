@@ -1,0 +1,3 @@
+720cef71f5d7acad88e65b2dcc19bdec7cc2b9249531f13d2f22719ff7e8f9cf  /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/programs/sndfile-convert
+65271d75ca23fde4df94043386da8d55c196ea68a7a0e160537843c636ad24e4  /home/v4ni114/libsndfile-security-analysis/findings/poc_minimized/poc_u1_heap_oob.flac
+b5b4e853d1998a87c96e15f30ca8643c2eacbdf410acbb1ef488c99621f20b35  /home/v4ni114/libsndfile-security-analysis/findings/poc_minimized/poc_u1_segv_0x4.flac

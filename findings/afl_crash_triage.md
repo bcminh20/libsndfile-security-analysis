@@ -1,60 +1,64 @@
-# AFL++ Crash Triage - libsndfile 1.0.28
+# Báo cáo Triage Crash AFL++ — libsndfile v1.0.28
 
-## Ket qua
+## 1. Tổng quan chiến dịch Fuzzing & Kết quả Triage
 
-- Pham vi: 56 file trong `findings/afl_crashes/`, khong tinh `decoy.txt`.
-- 56/56 mau deu la FLAC (magic `fLaC`) va deu tai hien voi binary AFL++ + ASan.
-- Stack signature chung: `flac_buffer_copy -> flac_read_loop -> flac_read_flac2i -> sf_readf_int`.
-- So loi goc duy nhat: **1**. Cac nhan `sig-06` cua AFL++ la nhieu input mutation, khong phai 56 vulnerability.
-- Phan bo hien tuong: **52 heap-buffer-overflow read**, **4 invalid/null read**; ca hai deu cung truy ve mot diem loi `target/libsndfile-1.0.28/src/flac.c:267`.
+* **Mục tiêu:** `target/libsndfile-1.0.28/programs/sndfile-convert` (biên dịch bằng `afl-clang-fast` kèm AddressSanitizer).
+* **Quy mô chiến dịch:** 4 tiến trình chạy song song (`main`, `s1`, `s2`, `s3`) trong **18 giờ thực tế** (tương đương **72 CPU-giờ / 3 CPU-ngày**), đạt **105 triệu** lần thực thi (tốc độ cộng dồn **1.613 execs/sec**), độ ổn định **99.95%**, độ phủ nhánh **15.69%**, ghi nhận **56 crash** (`main`: 16, `s1`: 15, `s2`: 11, `s3`: 14) và **0 hang**.
+* **Phạm vi triage:** Toàn bộ 56 tệp crash trong `findings/afl_crashes/` (không tính tệp giữ chỗ).
+* **Khả năng tái hiện:** 56/56 mẫu đều thuộc định dạng FLAC (magic `fLaC`) và tái hiện 100% với binary ASan.
+* **Chữ ký ngăn xếp chung:** `flac_buffer_copy -> flac_read_loop -> flac_read_flac2i -> sf_readf_int`.
+* **Số lỗ hổng gốc duy nhất (Unique Bug):** **1 (`U1`)**. 56 tệp `sig-06` là các biến thể đột biến đầu vào khác nhau cùng kích hoạt một điểm lỗi tại `src/flac.c:267`, không phải 56 lỗ hổng độc lập.
+* **Phân bố biểu hiện ASan:** **52 mẫu** `heap-buffer-overflow` (READ) và **4 mẫu** `SEGV` đọc địa chỉ không hợp lệ (`0x4`).
 
-## U1 - FLAC channel-count change lam sai lech buffer
+---
 
-**Muc do:** High (CWE-125, out-of-bounds read); tac dong da xac nhan la crash/DoS. Khong co bang chung trong batch nay de ket luan code execution.
+## 2. Phân tích lỗ hổng gốc duy nhất — U1
 
-**Diem loi:**
+* **Tên lỗi:** Đọc vượt biên bộ nhớ Heap do thay đổi số kênh (channel count) giữa luồng FLAC.
+* **Phân loại & Mức độ:** **High** — **CWE-125** (*Out-of-bounds Read*). Tác động đã xác nhận là làm sập tiến trình (Crash/DoS); chưa có bằng chứng cho phép thực thi mã tùy ý trong tập mẫu này.
+* **Vị trí mã nguồn:** `target/libsndfile-1.0.28/src/flac.c` (hàm `flac_buffer_copy`, dòng 166–271; điểm gây lỗi trực tiếp tại **dòng 267**).
 
-- `target/libsndfile-1.0.28/src/flac.c:166-271`, ham `flac_buffer_copy`.
-- Lenh loi tai dong 267: `buffer[j][pflac->bufferpos]`.
-- Guard hien tai chi gioi han destination (`offset + channels > pflac->len`) va blocksize, nhung tin vao `frame->header.channels`, `frame->header.blocksize` va cac channel buffer cua decoder.
-- Khi FLAC stream doi so channel giua cac frame (du lieu fuzz thuong lam stream 2-channel chuyen sang 1-channel), code van copy theo layout cu. Vi vay `buffer[j]` co the tro vao vung khong du dai hoac NULL/invalid, dan toi heap over-read hoac SEGV read 0x4.
+### Nguyên nhân gốc rễ (Root Cause)
+Tại dòng 267, vòng lặp sao chép mẫu âm thanh thực hiện truy cập `buffer[j][pflac->bufferpos]`. Các điều kiện kiểm tra hiện tại chỉ ràng buộc vùng đích (`offset + channels > pflac->len`) và `blocksize`, nhưng hoàn toàn tin tưởng `frame->header.channels`, `frame->header.blocksize` cùng mảng con trỏ kênh do decoder `libFLAC` cung cấp.
 
-**Bang chung ASan:**
+Khi luồng FLAC bị đột biến làm thay đổi số kênh giữa các frame (ví dụ đang giải mã luồng 2 kênh đột ngột chuyển sang 1 kênh), `flac_buffer_copy()` vẫn tiếp tục sao chép theo cấu trúc kênh cũ. Kết quả là `buffer[j]` trỏ sang vùng nhớ có kích thước không khớp hoặc con trỏ `NULL`/không hợp lệ, dẫn đến đọc vượt biên vùng heap hoặc lỗi truy cập vùng nhớ `0x4`.
 
-- 52 mau: `AddressSanitizer: heap-buffer-overflow`, `READ of size 4`, summary tai `flac.c:267:41`; vung bi doc vuot la vung heap do libFLAC cap phat.
-- 4 mau: `AddressSanitizer: SEGV on unknown address 0x4`, `READ`, cung tai `flac.c:267:41`.
-- Tat ca 56 mau co cung first frame va cung source location; khac nhau chi o mutation va kieu bieu hien cua ASan.
+### Bằng chứng từ AddressSanitizer
+* **52 mẫu (`heap-buffer-overflow`):** `READ of size 4` tại `src/flac.c:267:41`; vùng nhớ bị đọc tràn thuộc vùng heap do `libFLAC` cấp phát.
+* **4 mẫu (`SEGV`):** `SEGV on unknown address 0x4` (`READ`) tại đúng vị trí `src/flac.c:267:41`.
+* **Kết luận gom nhóm:** Cả 56 mẫu chia sẻ chung frame đầu tiên (`#0`) và cùng số dòng/cột `flac.c:267:41`; sự khác biệt giữa 52 và 4 mẫu chỉ nằm ở biểu hiện lỗi bộ nhớ tùy theo cách đột biến dữ liệu.
 
-## Doi chieu CVE
+---
 
-| CVE | Ket luan | Ly do |
-|---|---|---|
-| **CVE-2017-8363** | **Match chinh xac - U1** | CVE mo ta heap-based buffer over-read trong `flac_buffer_copy` cua libsndfile 1.0.28; ASan cua 52 mau trung khop stack va dong 267:41. |
-| CVE-2017-8362 | Bien the lien quan, khong dem them bug goc | CVE mo ta invalid read cung trong `flac_buffer_copy`; phu hop voi 4 mau SEGV read 0x4, nhung cung mot root cause/diem loi U1. |
-| CVE-2017-8361 | Khong gan cho batch nay | CVE nay la global-buffer-overflow; batch nay cho thay heap OOB read hoac null read, khong phai global overflow. |
-| CVE-2017-7741 / CVE-2017-7742 | Khong gan cho batch nay | Mo ta nhom loi cu trong luong resample va cac ban truoc 1.0.28; campaign nay chay `sndfile-convert` doc FLAC va stack khop U1. |
+## 3. Đối chiếu CVE & Bản vá Upstream
 
-**Ket luan CVE:** Neu bang bao cao can mot ID dai dien cho unique bug, dung **CVE-2017-8363**. Ghi chu CVE-2017-8362 la related manifestation, khong tach thanh vulnerability thu hai neu dang deduplicate theo root cause.
+| Mã CVE | Đánh giá | Cơ sở đối chiếu |
+| :--- | :--- | :--- |
+| **CVE-2017-8363** | **Khớp chính xác (ID đại diện cho U1)** | Mô tả lỗi *heap-based buffer over-read* trong `flac_buffer_copy()` của `libsndfile` 1.0.28; stack trace của 52 mẫu ASan trùng khớp tuyệt đối với vị trí `flac.c:267:41`. |
+| **CVE-2017-8362** | **Biểu hiện liên quan (không tách bug mới)** | Mô tả *invalid read* trong cùng hàm `flac_buffer_copy()`; phù hợp với 4 mẫu `SEGV read 0x4` nhưng xuất phát từ cùng nguyên nhân gốc `U1`. |
+| **CVE-2017-8361** | Không khớp | Là lỗi *global-buffer-overflow*, trong khi toàn bộ 56 mẫu chỉ ghi nhận *heap over-read* hoặc *invalid/NULL read*. |
+| **CVE-2017-7741 / CVE-2017-7742** | Không khớp | Thuộc nhóm lỗi cũ ở luồng resample/phiên bản trước 1.0.28, không nằm trên đường thực thi của chiến dịch này. |
 
-## Doi chieu upstream/fix
+**Thông tin bản vá upstream:**
+* **Commit vá lỗi:** `fd0484aba8e51d16af1e3a880f9b8b857b385eb3` (*"FLAC: Fix a buffer read overrun"*).
+* **Cơ chế khắc phục:** Phát hiện sự thay đổi `channel count` giữa luồng FLAC và dừng giải mã sớm kèm mã lỗi trước khi truyền bộ đệm vào `flac_buffer_copy()`.
+* **Nguồn tham chiếu:**
+  * NVD CVE-2017-8363: `https://nvd.nist.gov/vuln/detail/CVE-2017-8363`
+  * NVD CVE-2017-8362: `https://nvd.nist.gov/vuln/detail/CVE-2017-8362`
+  * Upstream Issue #233: `https://github.com/libsndfile/libsndfile/issues/233`
+  * Upstream Commit: `https://github.com/libsndfile/libsndfile/commit/fd0484aba8e51d16af1e3a880f9b8b857b385eb3`
 
-Upstream commit `fd0484aba8e51d16af1e3a880f9b8b857b385eb3` co tieu de “FLAC: Fix a buffer read overrun” va noi ro loi xay ra khi doc FLAC doi tu 2 channel sang 1 channel giua stream. Huong fix la phat hien channel-count change va dung doc voi loi, truoc khi `flac_buffer_copy` tiep tuc su dung buffer theo layout cu.
+---
 
-## Nguon doi chieu
+## 4. Phương pháp, Môi trường & Hạn chế
 
-- NVD: `https://nvd.nist.gov/vuln/detail/CVE-2017-8363`
-- NVD: `https://nvd.nist.gov/vuln/detail/CVE-2017-8362`
-- Upstream issue #233: `https://github.com/libsndfile/libsndfile/issues/233`
-- Upstream fix: `https://github.com/libsndfile/libsndfile/commit/fd0484aba8e51d16af1e3a880f9b8b857b385eb3`
+* **Binary kiểm chứng:** `target/libsndfile-1.0.28/programs/sndfile-convert` (Build ID: `b9b65f329de9026796e6e19ba8fd0977d4429798`, tích hợp AFL++ và ASan).
+* **Ghi chú môi trường tái hiện:** Trên máy thực hiện triage không có sẵn thư viện `libFLAC.so.14`, nên đã nạp bản runtime `libFLAC` tương thích ABI đặt tạm trong `/tmp` để chạy lại mà không chỉnh sửa mã nguồn hay binary trong repo. *(Khuyến nghị chạy xác nhận lại 1 mẫu đại diện trên đúng máy build gốc để đồng bộ môi trường.)*
+* **Giới hạn bề mặt tấn công (Reachability):** Lệnh fuzzing `sndfile-convert @@ /dev/shm/afl_out_*.wav` sử dụng định dạng đầu ra mặc định (PCM WAV), do đó fuzzer không đi vào các nhánh mã hóa chuyên biệt như `-alaw` hay `-ulaw` (`d2alaw_array`, `d2ulaw_array`). Đây là nguyên nhân chính khiến độ phủ dừng ở `15.69%` và các lỗi thuộc nhánh mã hóa được phát hiện bởi ESBMC thay vì AFL++.
+* **Dữ liệu chi tiết:** Bảng phân loại đầy đủ 56 mẫu đầu vào được lưu tại `findings/afl_crash_triage.tsv`.
 
-## Phuong phap va han che
+---
 
-- Binary dung de triage la `target/libsndfile-1.0.28/programs/sndfile-convert`, Build ID `b9b65f329de9026796e6e19ba8fd0977d4429798`, co ca AFL++ va ASan instrumentation.
-- Tren may hien tai, binary nay yeu cau `libFLAC.so.14` khong co san; minh dung runtime libFLAC ABI-compatible trong `/tmp` de chay lai. Khong thay doi source hay binary trong repo.
-- Viec gan CVE duoc xac nhan them bang stack trace upstream cong bo cho cung binary/version, cung ham va cung dong `flac.c:267:41`.
-- Manifest day du 56 input va cluster nam trong `findings/afl_crash_triage.tsv`.
+## 5. Tóm tắt đưa vào báo cáo nhóm
 
-## Tom tat de dua vao bao cao nhom
-
-> AFL++ thu duoc 56 crash nhung sau ASan stack triage chi con 1 unique bug: libsndfile 1.0.28 doc FLAC co channel count thay doi giua stream, sau do `flac_buffer_copy()` tai `src/flac.c:267` doc vuot bien heap. 52 mau cho heap-buffer-overflow read va 4 mau cho invalid/null read. Loi khop CVE-2017-8363; 4 invalid-read mau co the doi chieu them CVE-2017-8362 nhung khong tach thanh bug goc moi.
-
+> Sau 18 giờ fuzzing song song trên 4 nhân (72 CPU-giờ, 105 triệu lần thực thi), AFL++ thu được 56 tệp crash nhưng quá trình triage bằng ASan xác định tất cả đều hội tụ về **1 lỗ hổng gốc duy nhất (`U1`)**: khi tệp FLAC thay đổi số kênh giữa luồng, hàm `flac_buffer_copy()` tại `src/flac.c:267` thực hiện đọc vượt biên bộ nhớ heap. Trong 56 mẫu, 52 mẫu biểu hiện dưới dạng `heap-buffer-overflow` (khớp chính xác **CVE-2017-8363**) và 4 mẫu biểu hiện dưới dạng `SEGV` đọc địa chỉ `0x4` (tương ứng biểu hiện **CVE-2017-8362** trên cùng một nguyên nhân gốc).

@@ -346,10 +346,30 @@ f2alaw_array (const float *ptr, int count, unsigned char *buffer, float normfact
 static inline void
 d2alaw_array (const double *ptr, int count, unsigned char *buffer, double normfact)
 {	while (--count >= 0)
-	{	if (ptr [count] >= 0)
-			buffer [count] = alaw_encode [lrint (normfact * ptr [count])] ;
+	{	double val = ptr [count] ;
+		long idx ;
+
+		if (! isfinite (val))
+		{	buffer [count] = alaw_encode [0] ;
+			continue ;
+			} ;
+
+		if (val >= 0.0)
+		{	idx = lrint (normfact * val) ;
+			if (idx < 0)
+				idx = 0 ;
+			else if (idx >= (long) ARRAY_LEN (alaw_encode))
+				idx = ARRAY_LEN (alaw_encode) - 1 ;
+			buffer [count] = alaw_encode [idx] ;
+			}
 		else
-			buffer [count] = 0x7F & alaw_encode [- lrint (normfact * ptr [count])] ;
+		{	idx = lrint (-normfact * val) ;
+			if (idx < 0)
+				idx = 0 ;
+			else if (idx >= (long) ARRAY_LEN (alaw_encode))
+				idx = ARRAY_LEN (alaw_encode) - 1 ;
+			buffer [count] = 0x7F & alaw_encode [idx] ;
+			} ;
 		} ;
 } /* d2alaw_array */
 

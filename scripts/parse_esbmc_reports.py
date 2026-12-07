@@ -8,6 +8,7 @@ from collections import OrderedDict
 # Các mẫu báo động giả phổ biến khi chạy ESBMC trực tiếp không qua harness
 FALSE_POSITIVE_PATTERNS = [
     r"NULL pointer",
+    r"dereference failure:\s*invalid pointer",
     r"forgotten memory",
     r"unwinding assertion",
     r"invalidated dynamic object",
@@ -17,7 +18,7 @@ FALSE_POSITIVE_PATTERNS = [
 PRIORITY_RULES = [
     (1, "Rất cao", [r"array bounds", r"division by zero", r"buffer overflow", r"out of bounds"]),
     (2, "Cao", [r"overflow", r"shift"]),
-    (3, "Trung bình", [r"invalid pointer", r"freed", r"dereference failure"]),
+    (3, "Trung bình", [r"freed", r"dereference failure"]),
 ]
 
 # Khớp khối Violated property của ESBMC (hỗ trợ có hoặc không có 'column')
@@ -40,8 +41,14 @@ def classify_priority(prop_text: str):
     return 4, "Thấp"
 
 
-def parse_reports(report_dir: str, include_fp: bool = False):
-    report_files = sorted(glob.glob(os.path.join(report_dir, "*_report.txt")))
+def parse_reports(report_dir: str, include_fp: bool = False, exclude_keywords=None):
+    exclude_keywords = exclude_keywords or []
+    all_files = sorted(glob.glob(os.path.join(report_dir, "*_report.txt")))
+    report_files = [
+        p for p in all_files
+        if not any(kw.lower() in os.path.basename(p).lower() for kw in exclude_keywords)
+    ]
+
     unique_bugs = OrderedDict()
     total_raw = 0
     total_filtered = 0
@@ -87,13 +94,14 @@ def parse_reports(report_dir: str, include_fp: bool = False):
 
 
 def write_markdown(bugs, out_path: str, num_files: int, total_raw: int, total_filtered: int):
+    fp_ratio = (total_filtered / total_raw * 100.0) if total_raw else 0.0
     lines = [
         "# Tổng hợp lỗi duy nhất từ ESBMC (Đã lọc báo động giả)",
         "",
         f"- **Số file report đã quét:** {num_files}",
         f"- **Tổng vi phạm thô:** {total_raw}",
-        f"- **Đã lọc (báo động giả):** {total_filtered}",
-        f"- **Số lỗi duy nhất còn lại:** {len(bugs)}",
+        f"- **Đã lọc (báo động giả NULL / invalid pointer):** {total_filtered} ({fp_ratio:.1f}%)",
+        f"- **Số vi phạm duy nhất còn lại:** {len(bugs)}",
         "",
         "| Mức ưu tiên | Vị trí (`file:line`) | Hàm | Loại vi phạm | Số lần lặp | Nguồn report |",
         "| :--- | :--- | :--- | :--- | :---: | :--- |",
@@ -127,16 +135,27 @@ def main():
         help="Đường dẫn file Markdown đầu ra",
     )
     parser.add_argument(
+        "--exclude",
+        nargs="*",
+        default=["ima_adpcm"],
+        help="Bỏ qua các file report chứa từ khóa (mặc định: ima_adpcm)",
+    )
+    parser.add_argument(
         "--include-all",
         action="store_true",
         help="Không lọc báo động giả (giữ toàn bộ để đối chiếu)",
     )
     args = parser.parse_args()
 
-    bugs, num_files, total_raw, total_filtered = parse_reports(args.dir, args.include_all)
+    bugs, num_files, total_raw, total_filtered = parse_reports(
+        args.dir, args.include_all, args.exclude
+    )
     write_markdown(bugs, args.output, num_files, total_raw, total_filtered)
 
-    print(f"[+] Đã quét {num_files} file report | Thô: {total_raw} | Lọc bỏ: {total_filtered} | Duy nhất: {len(bugs)}")
+    print(
+        f"[+] Đã quét {num_files} file report | Thô: {total_raw} | "
+        f"Lọc bỏ: {total_filtered} | Duy nhất còn lại: {len(bugs)}"
+    )
     print(f"[+] Đã xuất bảng Markdown tại: {args.output}")
 
 

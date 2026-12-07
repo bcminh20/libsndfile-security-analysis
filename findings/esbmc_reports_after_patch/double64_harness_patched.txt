@@ -1,0 +1,1715 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c
+In file included from /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c:1:
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c:28:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+   28 | #if COMPILER_IS_GCC && CPU_IS_X86
+      |                        ^
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:22: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                  ^
+In file included from /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c:1:
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c:28:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:42: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                      ^
+In file included from /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c:1:
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c:28:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:62: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                                          ^
+In file included from /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c:1:
+In file included from /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c:28:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfendian.h:28:24: warning: macro expansion producing 'defined' has undefined behavior [-Wexpansion-to-defined]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/sfconfig.h:116:82: note: expanded from macro 'CPU_IS_X86'
+  116 | #define CPU_IS_X86              (defined __i486__ || defined __i586__ || defined __i686__ || defined __x86_64__)
+      |                                                                                              ^
+In file included from /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c:1:
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c:602:45: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+  602 |         scale = (psf->float_int_mult == 0) ? 1.0 : 0x7FFFFFFF / psf->float_max ;
+      |                                                    ^~~~~~~~~~ ~
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c:841:45: warning: implicit conversion from 'int' to 'float' changes value from 2147483647 to 2147483648 [-Wimplicit-const-int-float-conversion]
+  841 |         scale = (psf->float_int_mult == 0) ? 1.0 : 0x7FFFFFFF / psf->float_max ;
+      |                                                    ^~~~~~~~~~ ~
+Converting
+WARNING: no definition for external symbol stdin declared at file /esbmc-vfs/libc/headers/stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file /esbmc-vfs/libc/headers/stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file /esbmc-vfs/libc/headers/stdio.h line 31 column 1
+WARNING: no definition for external symbol signgam declared at file /usr/include/math.h line 991 column 1
+WARNING: no definition for external symbol errno declared at file /esbmc-vfs/libc/library/stdlib.c line 13 column 1
+Generating GOTO Program
+GOTO program creation time: 0.794s
+GOTO program processing time: 0.054s
+Starting Bounded Model Checking
+WARNING: no body for function psf_log_printf
+WARNING: no body for function psf_log_printf
+Symex completed in: 0.125s (371 assignments)
+Caching time: 0.000s (removed 0 assertions)
+Slicing time: 0.005s (removed 277 assignments)
+Generated 198 VCC(s), 37 remaining after simplification (94 assignments)
+No solver specified; defaulting to bitwuzla
+Slicing time: 0.000s (removed 56 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on shl at file /esbmc-vfs/libc/library/libm/musl/exp2f_data.c line 12 column 1' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=16 },
+    .rsrc={ .path=nil, .dir=nil, .name=nil, .filedes=nil, .savedes=nil,
+    .do_not_close_descriptor=nil, .mode=nil },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf=nil, .indx=nil },
+    .header={ .ptr=nil, .indx=nil, .end=nil, .len=nil }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=nil, .storage_len=nil, .storage_used=nil,
+    .flags=nil }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483613, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info={ .pointer_object=nil, .pointer_offset=nil }, .cues={ .pointer_object=nil, .pointer_offset=nil },
+    .loop_info={ .pointer_object=nil, .pointer_offset=nil },
+    .instrument={ .pointer_object=nil, .pointer_offset=nil },
+    .broadcast_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .cart_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .channel_map={ .pointer_object=nil, .pointer_offset=nil },
+    .filelength=0,
+    .fileoffset=0, .rsrclength=0, .dataoffset=0,
+    .datalength=0, .dataend=0, .blockwidth=0,
+    .bytewidth=0, .dither={ .pointer_object=nil, .pointer_offset=nil }, .interleave={ .pointer_object=nil, .pointer_offset=nil },
+    .last_op=0,
+    .read_current=0, .write_current=0, .container_data={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_data={ .pointer_object=nil, .pointer_offset=nil },
+    .write_dither={ .type=nil, .level=nil, .name=nil },
+    .read_dither={ .type=nil, .level=nil, .name=nil },
+    .norm_double=0,
+    .norm_float=0, .auto_header=0, .ieee_replace=0,
+    .read_short={ .pointer_object=nil, .pointer_offset=nil }, .read_int={ .pointer_object=nil, .pointer_offset=nil },
+    .read_float={ .pointer_object=nil, .pointer_offset=nil },
+    .read_double={ .pointer_object=nil, .pointer_offset=nil },
+    .write_short={ .pointer_object=nil, .pointer_offset=nil },
+    .write_int={ .pointer_object=nil, .pointer_offset=nil },
+    .write_float={ .pointer_object=nil, .pointer_offset=nil },
+    .write_double={ .pointer_object=nil, .pointer_offset=nil },
+    .seek={ .pointer_object=nil, .pointer_offset=nil },
+    .write_header={ .pointer_object=nil, .pointer_offset=nil },
+    .command={ .pointer_object=nil, .pointer_offset=nil },
+    .byterate={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_close={ .pointer_object=nil, .pointer_offset=nil },
+    .container_close={ .pointer_object=nil, .pointer_offset=nil },
+    .format_desc={ .pointer_object=nil, .pointer_offset=nil },
+    .virtual_io=0,
+    .vio={ .get_filelen=nil, .seek=nil, .read=nil, .write=nil,
+    .tell=nil }, .vio_user_data={ .pointer_object=nil, .pointer_offset=nil },
+    .iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .rchunks={ .count=nil, .used=nil, .chunks=nil },
+    .wchunks={ .count=nil, .used=nil, .chunks=nil },
+    .set_chunk={ .pointer_object=nil, .pointer_offset=nil },
+    .next_chunk_iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_size={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_data={ .pointer_object=nil, .pointer_offset=nil } }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8 (00000000 00000000 00000000 00001000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.000s (removed 53 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=16 },
+    .rsrc={ .path=nil, .dir=nil, .name=nil, .filedes=nil, .savedes=nil,
+    .do_not_close_descriptor=nil, .mode=nil },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf=nil, .indx=nil },
+    .header={ .ptr=nil, .indx=nil, .end=nil, .len=nil }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=nil, .storage_len=nil, .storage_used=nil,
+    .flags=nil }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483613, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info={ .pointer_object=nil, .pointer_offset=nil }, .cues={ .pointer_object=nil, .pointer_offset=nil },
+    .loop_info={ .pointer_object=nil, .pointer_offset=nil },
+    .instrument={ .pointer_object=nil, .pointer_offset=nil },
+    .broadcast_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .cart_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .channel_map={ .pointer_object=nil, .pointer_offset=nil },
+    .filelength=0,
+    .fileoffset=0, .rsrclength=0, .dataoffset=0,
+    .datalength=0, .dataend=0, .blockwidth=0,
+    .bytewidth=0, .dither={ .pointer_object=nil, .pointer_offset=nil }, .interleave={ .pointer_object=nil, .pointer_offset=nil },
+    .last_op=0,
+    .read_current=0, .write_current=0, .container_data={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_data={ .pointer_object=nil, .pointer_offset=nil },
+    .write_dither={ .type=nil, .level=nil, .name=nil },
+    .read_dither={ .type=nil, .level=nil, .name=nil },
+    .norm_double=0,
+    .norm_float=0, .auto_header=0, .ieee_replace=0,
+    .read_short={ .pointer_object=nil, .pointer_offset=nil }, .read_int={ .pointer_object=nil, .pointer_offset=nil },
+    .read_float={ .pointer_object=nil, .pointer_offset=nil },
+    .read_double={ .pointer_object=nil, .pointer_offset=nil },
+    .write_short={ .pointer_object=nil, .pointer_offset=nil },
+    .write_int={ .pointer_object=nil, .pointer_offset=nil },
+    .write_float={ .pointer_object=nil, .pointer_offset=nil },
+    .write_double={ .pointer_object=nil, .pointer_offset=nil },
+    .seek={ .pointer_object=nil, .pointer_offset=nil },
+    .write_header={ .pointer_object=nil, .pointer_offset=nil },
+    .command={ .pointer_object=nil, .pointer_offset=nil },
+    .byterate={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_close={ .pointer_object=nil, .pointer_offset=nil },
+    .container_close={ .pointer_object=nil, .pointer_offset=nil },
+    .format_desc={ .pointer_object=nil, .pointer_offset=nil },
+    .virtual_io=0,
+    .vio={ .get_filelen=nil, .seek=nil, .read=nil, .write=nil,
+    .tell=nil }, .vio_user_data={ .pointer_object=nil, .pointer_offset=nil },
+    .iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .rchunks={ .count=nil, .used=nil, .chunks=nil },
+    .wchunks={ .count=nil, .used=nil, .chunks=nil },
+    .set_chunk={ .pointer_object=nil, .pointer_offset=nil },
+    .next_chunk_iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_size={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_data={ .pointer_object=nil, .pointer_offset=nil } }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8 (00000000 00000000 00000000 00001000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.000s (removed 46 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.001s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=16 },
+    .rsrc={ .path=nil, .dir=nil, .name=nil, .filedes=nil, .savedes=nil,
+    .do_not_close_descriptor=nil, .mode=nil },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf=nil, .indx=nil },
+    .header={ .ptr=nil, .indx=nil, .end=nil, .len=nil }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=nil, .storage_len=nil, .storage_used=nil,
+    .flags=nil }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483613, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info={ .pointer_object=nil, .pointer_offset=nil }, .cues={ .pointer_object=nil, .pointer_offset=nil },
+    .loop_info={ .pointer_object=nil, .pointer_offset=nil },
+    .instrument={ .pointer_object=nil, .pointer_offset=nil },
+    .broadcast_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .cart_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .channel_map={ .pointer_object=nil, .pointer_offset=nil },
+    .filelength=0,
+    .fileoffset=0, .rsrclength=0, .dataoffset=0,
+    .datalength=0, .dataend=0, .blockwidth=0,
+    .bytewidth=0, .dither={ .pointer_object=nil, .pointer_offset=nil }, .interleave={ .pointer_object=nil, .pointer_offset=nil },
+    .last_op=0,
+    .read_current=0, .write_current=0, .container_data={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_data={ .pointer_object=nil, .pointer_offset=nil },
+    .write_dither={ .type=nil, .level=nil, .name=nil },
+    .read_dither={ .type=nil, .level=nil, .name=nil },
+    .norm_double=0,
+    .norm_float=0, .auto_header=0, .ieee_replace=0,
+    .read_short={ .pointer_object=nil, .pointer_offset=nil }, .read_int={ .pointer_object=nil, .pointer_offset=nil },
+    .read_float={ .pointer_object=nil, .pointer_offset=nil },
+    .read_double={ .pointer_object=nil, .pointer_offset=nil },
+    .write_short={ .pointer_object=nil, .pointer_offset=nil },
+    .write_int={ .pointer_object=nil, .pointer_offset=nil },
+    .write_float={ .pointer_object=nil, .pointer_offset=nil },
+    .write_double={ .pointer_object=nil, .pointer_offset=nil },
+    .seek={ .pointer_object=nil, .pointer_offset=nil },
+    .write_header={ .pointer_object=nil, .pointer_offset=nil },
+    .command={ .pointer_object=nil, .pointer_offset=nil },
+    .byterate={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_close={ .pointer_object=nil, .pointer_offset=nil },
+    .container_close={ .pointer_object=nil, .pointer_offset=nil },
+    .format_desc={ .pointer_object=nil, .pointer_offset=nil },
+    .virtual_io=0,
+    .vio={ .get_filelen=nil, .seek=nil, .read=nil, .write=nil,
+    .tell=nil }, .vio_user_data={ .pointer_object=nil, .pointer_offset=nil },
+    .iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .rchunks={ .count=nil, .used=nil, .chunks=nil },
+    .wchunks={ .count=nil, .used=nil, .chunks=nil },
+    .set_chunk={ .pointer_object=nil, .pointer_offset=nil },
+    .next_chunk_iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_size={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_data={ .pointer_object=nil, .pointer_offset=nil } }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8 (00000000 00000000 00000000 00001000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.000s (removed 45 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 43 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=16 },
+    .rsrc={ .path=nil, .dir=nil, .name=nil, .filedes=nil, .savedes=nil,
+    .do_not_close_descriptor=nil, .mode=nil },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf=nil, .indx=nil },
+    .header={ .ptr=nil, .indx=nil, .end=nil, .len=nil }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=nil, .storage_len=nil, .storage_used=nil,
+    .flags=nil }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483613, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info={ .pointer_object=nil, .pointer_offset=nil }, .cues={ .pointer_object=nil, .pointer_offset=nil },
+    .loop_info={ .pointer_object=nil, .pointer_offset=nil },
+    .instrument={ .pointer_object=nil, .pointer_offset=nil },
+    .broadcast_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .cart_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .channel_map={ .pointer_object=nil, .pointer_offset=nil },
+    .filelength=0,
+    .fileoffset=0, .rsrclength=0, .dataoffset=0,
+    .datalength=0, .dataend=0, .blockwidth=0,
+    .bytewidth=0, .dither={ .pointer_object=nil, .pointer_offset=nil }, .interleave={ .pointer_object=nil, .pointer_offset=nil },
+    .last_op=0,
+    .read_current=0, .write_current=0, .container_data={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_data={ .pointer_object=nil, .pointer_offset=nil },
+    .write_dither={ .type=nil, .level=nil, .name=nil },
+    .read_dither={ .type=nil, .level=nil, .name=nil },
+    .norm_double=0,
+    .norm_float=0, .auto_header=0, .ieee_replace=0,
+    .read_short={ .pointer_object=nil, .pointer_offset=nil }, .read_int={ .pointer_object=nil, .pointer_offset=nil },
+    .read_float={ .pointer_object=nil, .pointer_offset=nil },
+    .read_double={ .pointer_object=nil, .pointer_offset=nil },
+    .write_short={ .pointer_object=nil, .pointer_offset=nil },
+    .write_int={ .pointer_object=nil, .pointer_offset=nil },
+    .write_float={ .pointer_object=nil, .pointer_offset=nil },
+    .write_double={ .pointer_object=nil, .pointer_offset=nil },
+    .seek={ .pointer_object=nil, .pointer_offset=nil },
+    .write_header={ .pointer_object=nil, .pointer_offset=nil },
+    .command={ .pointer_object=nil, .pointer_offset=nil },
+    .byterate={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_close={ .pointer_object=nil, .pointer_offset=nil },
+    .container_close={ .pointer_object=nil, .pointer_offset=nil },
+    .format_desc={ .pointer_object=nil, .pointer_offset=nil },
+    .virtual_io=0,
+    .vio={ .get_filelen=nil, .seek=nil, .read=nil, .write=nil,
+    .tell=nil }, .vio_user_data={ .pointer_object=nil, .pointer_offset=nil },
+    .iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .rchunks={ .count=nil, .used=nil, .chunks=nil },
+    .wchunks={ .count=nil, .used=nil, .chunks=nil },
+    .set_chunk={ .pointer_object=nil, .pointer_offset=nil },
+    .next_chunk_iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_size={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_data={ .pointer_object=nil, .pointer_offset=nil } }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8 (00000000 00000000 00000000 00001000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.001s (removed 44 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 42 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=16 },
+    .rsrc={ .path=nil, .dir=nil, .name=nil, .filedes=nil, .savedes=nil,
+    .do_not_close_descriptor=nil, .mode=nil },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf=nil, .indx=nil },
+    .header={ .ptr=nil, .indx=nil, .end=nil, .len=nil }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=nil, .storage_len=nil, .storage_used=nil,
+    .flags=nil }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483613, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info={ .pointer_object=nil, .pointer_offset=nil }, .cues={ .pointer_object=nil, .pointer_offset=nil },
+    .loop_info={ .pointer_object=nil, .pointer_offset=nil },
+    .instrument={ .pointer_object=nil, .pointer_offset=nil },
+    .broadcast_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .cart_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .channel_map={ .pointer_object=nil, .pointer_offset=nil },
+    .filelength=0,
+    .fileoffset=0, .rsrclength=0, .dataoffset=0,
+    .datalength=0, .dataend=0, .blockwidth=0,
+    .bytewidth=0, .dither={ .pointer_object=nil, .pointer_offset=nil }, .interleave={ .pointer_object=nil, .pointer_offset=nil },
+    .last_op=0,
+    .read_current=0, .write_current=0, .container_data={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_data={ .pointer_object=nil, .pointer_offset=nil },
+    .write_dither={ .type=nil, .level=nil, .name=nil },
+    .read_dither={ .type=nil, .level=nil, .name=nil },
+    .norm_double=0,
+    .norm_float=0, .auto_header=0, .ieee_replace=0,
+    .read_short={ .pointer_object=nil, .pointer_offset=nil }, .read_int={ .pointer_object=nil, .pointer_offset=nil },
+    .read_float={ .pointer_object=nil, .pointer_offset=nil },
+    .read_double={ .pointer_object=nil, .pointer_offset=nil },
+    .write_short={ .pointer_object=nil, .pointer_offset=nil },
+    .write_int={ .pointer_object=nil, .pointer_offset=nil },
+    .write_float={ .pointer_object=nil, .pointer_offset=nil },
+    .write_double={ .pointer_object=nil, .pointer_offset=nil },
+    .seek={ .pointer_object=nil, .pointer_offset=nil },
+    .write_header={ .pointer_object=nil, .pointer_offset=nil },
+    .command={ .pointer_object=nil, .pointer_offset=nil },
+    .byterate={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_close={ .pointer_object=nil, .pointer_offset=nil },
+    .container_close={ .pointer_object=nil, .pointer_offset=nil },
+    .format_desc={ .pointer_object=nil, .pointer_offset=nil },
+    .virtual_io=0,
+    .vio={ .get_filelen=nil, .seek=nil, .read=nil, .write=nil,
+    .tell=nil }, .vio_user_data={ .pointer_object=nil, .pointer_offset=nil },
+    .iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .rchunks={ .count=nil, .used=nil, .chunks=nil },
+    .wchunks={ .count=nil, .used=nil, .chunks=nil },
+    .set_chunk={ .pointer_object=nil, .pointer_offset=nil },
+    .next_chunk_iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_size={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_data={ .pointer_object=nil, .pointer_offset=nil } }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8 (00000000 00000000 00000000 00001000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.000s (removed 43 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 41 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=16 },
+    .rsrc={ .path=nil, .dir=nil, .name=nil, .filedes=nil, .savedes=nil,
+    .do_not_close_descriptor=nil, .mode=nil },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf=nil, .indx=nil },
+    .header={ .ptr=nil, .indx=nil, .end=nil, .len=nil }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=nil, .storage_len=nil, .storage_used=nil,
+    .flags=nil }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483613, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info={ .pointer_object=nil, .pointer_offset=nil }, .cues={ .pointer_object=nil, .pointer_offset=nil },
+    .loop_info={ .pointer_object=nil, .pointer_offset=nil },
+    .instrument={ .pointer_object=nil, .pointer_offset=nil },
+    .broadcast_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .cart_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .channel_map={ .pointer_object=nil, .pointer_offset=nil },
+    .filelength=0,
+    .fileoffset=0, .rsrclength=0, .dataoffset=0,
+    .datalength=0, .dataend=0, .blockwidth=0,
+    .bytewidth=0, .dither={ .pointer_object=nil, .pointer_offset=nil }, .interleave={ .pointer_object=nil, .pointer_offset=nil },
+    .last_op=0,
+    .read_current=0, .write_current=0, .container_data={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_data={ .pointer_object=nil, .pointer_offset=nil },
+    .write_dither={ .type=nil, .level=nil, .name=nil },
+    .read_dither={ .type=nil, .level=nil, .name=nil },
+    .norm_double=0,
+    .norm_float=0, .auto_header=0, .ieee_replace=0,
+    .read_short={ .pointer_object=nil, .pointer_offset=nil }, .read_int={ .pointer_object=nil, .pointer_offset=nil },
+    .read_float={ .pointer_object=nil, .pointer_offset=nil },
+    .read_double={ .pointer_object=nil, .pointer_offset=nil },
+    .write_short={ .pointer_object=nil, .pointer_offset=nil },
+    .write_int={ .pointer_object=nil, .pointer_offset=nil },
+    .write_float={ .pointer_object=nil, .pointer_offset=nil },
+    .write_double={ .pointer_object=nil, .pointer_offset=nil },
+    .seek={ .pointer_object=nil, .pointer_offset=nil },
+    .write_header={ .pointer_object=nil, .pointer_offset=nil },
+    .command={ .pointer_object=nil, .pointer_offset=nil },
+    .byterate={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_close={ .pointer_object=nil, .pointer_offset=nil },
+    .container_close={ .pointer_object=nil, .pointer_offset=nil },
+    .format_desc={ .pointer_object=nil, .pointer_offset=nil },
+    .virtual_io=0,
+    .vio={ .get_filelen=nil, .seek=nil, .read=nil, .write=nil,
+    .tell=nil }, .vio_user_data={ .pointer_object=nil, .pointer_offset=nil },
+    .iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .rchunks={ .count=nil, .used=nil, .chunks=nil },
+    .wchunks={ .count=nil, .used=nil, .chunks=nil },
+    .set_chunk={ .pointer_object=nil, .pointer_offset=nil },
+    .next_chunk_iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_size={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_data={ .pointer_object=nil, .pointer_offset=nil } }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8 (00000000 00000000 00000000 00001000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.000s (removed 42 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 40 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=16 },
+    .rsrc={ .path=nil, .dir=nil, .name=nil, .filedes=nil, .savedes=nil,
+    .do_not_close_descriptor=nil, .mode=nil },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf=nil, .indx=nil },
+    .header={ .ptr=nil, .indx=nil, .end=nil, .len=nil }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=nil, .storage_len=nil, .storage_used=nil,
+    .flags=nil }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483613, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info={ .pointer_object=nil, .pointer_offset=nil }, .cues={ .pointer_object=nil, .pointer_offset=nil },
+    .loop_info={ .pointer_object=nil, .pointer_offset=nil },
+    .instrument={ .pointer_object=nil, .pointer_offset=nil },
+    .broadcast_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .cart_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .channel_map={ .pointer_object=nil, .pointer_offset=nil },
+    .filelength=0,
+    .fileoffset=0, .rsrclength=0, .dataoffset=0,
+    .datalength=0, .dataend=0, .blockwidth=0,
+    .bytewidth=0, .dither={ .pointer_object=nil, .pointer_offset=nil }, .interleave={ .pointer_object=nil, .pointer_offset=nil },
+    .last_op=0,
+    .read_current=0, .write_current=0, .container_data={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_data={ .pointer_object=nil, .pointer_offset=nil },
+    .write_dither={ .type=nil, .level=nil, .name=nil },
+    .read_dither={ .type=nil, .level=nil, .name=nil },
+    .norm_double=0,
+    .norm_float=0, .auto_header=0, .ieee_replace=0,
+    .read_short={ .pointer_object=nil, .pointer_offset=nil }, .read_int={ .pointer_object=nil, .pointer_offset=nil },
+    .read_float={ .pointer_object=nil, .pointer_offset=nil },
+    .read_double={ .pointer_object=nil, .pointer_offset=nil },
+    .write_short={ .pointer_object=nil, .pointer_offset=nil },
+    .write_int={ .pointer_object=nil, .pointer_offset=nil },
+    .write_float={ .pointer_object=nil, .pointer_offset=nil },
+    .write_double={ .pointer_object=nil, .pointer_offset=nil },
+    .seek={ .pointer_object=nil, .pointer_offset=nil },
+    .write_header={ .pointer_object=nil, .pointer_offset=nil },
+    .command={ .pointer_object=nil, .pointer_offset=nil },
+    .byterate={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_close={ .pointer_object=nil, .pointer_offset=nil },
+    .container_close={ .pointer_object=nil, .pointer_offset=nil },
+    .format_desc={ .pointer_object=nil, .pointer_offset=nil },
+    .virtual_io=0,
+    .vio={ .get_filelen=nil, .seek=nil, .read=nil, .write=nil,
+    .tell=nil }, .vio_user_data={ .pointer_object=nil, .pointer_offset=nil },
+    .iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .rchunks={ .count=nil, .used=nil, .chunks=nil },
+    .wchunks={ .count=nil, .used=nil, .chunks=nil },
+    .set_chunk={ .pointer_object=nil, .pointer_offset=nil },
+    .next_chunk_iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_size={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_data={ .pointer_object=nil, .pointer_offset=nil } }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8 (00000000 00000000 00000000 00001000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.001s (removed 41 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.001s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.001s
+Slicing time: 0.000s (removed 39 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=16 },
+    .rsrc={ .path=nil, .dir=nil, .name=nil, .filedes=nil, .savedes=nil,
+    .do_not_close_descriptor=nil, .mode=nil },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf=nil, .indx=nil },
+    .header={ .ptr=nil, .indx=nil, .end=nil, .len=nil }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=nil, .storage_len=nil, .storage_used=nil,
+    .flags=nil }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483613, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info={ .pointer_object=nil, .pointer_offset=nil }, .cues={ .pointer_object=nil, .pointer_offset=nil },
+    .loop_info={ .pointer_object=nil, .pointer_offset=nil },
+    .instrument={ .pointer_object=nil, .pointer_offset=nil },
+    .broadcast_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .cart_16k={ .pointer_object=nil, .pointer_offset=nil },
+    .channel_map={ .pointer_object=nil, .pointer_offset=nil },
+    .filelength=0,
+    .fileoffset=0, .rsrclength=0, .dataoffset=0,
+    .datalength=0, .dataend=0, .blockwidth=0,
+    .bytewidth=0, .dither={ .pointer_object=nil, .pointer_offset=nil }, .interleave={ .pointer_object=nil, .pointer_offset=nil },
+    .last_op=0,
+    .read_current=0, .write_current=0, .container_data={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_data={ .pointer_object=nil, .pointer_offset=nil },
+    .write_dither={ .type=nil, .level=nil, .name=nil },
+    .read_dither={ .type=nil, .level=nil, .name=nil },
+    .norm_double=0,
+    .norm_float=0, .auto_header=0, .ieee_replace=0,
+    .read_short={ .pointer_object=nil, .pointer_offset=nil }, .read_int={ .pointer_object=nil, .pointer_offset=nil },
+    .read_float={ .pointer_object=nil, .pointer_offset=nil },
+    .read_double={ .pointer_object=nil, .pointer_offset=nil },
+    .write_short={ .pointer_object=nil, .pointer_offset=nil },
+    .write_int={ .pointer_object=nil, .pointer_offset=nil },
+    .write_float={ .pointer_object=nil, .pointer_offset=nil },
+    .write_double={ .pointer_object=nil, .pointer_offset=nil },
+    .seek={ .pointer_object=nil, .pointer_offset=nil },
+    .write_header={ .pointer_object=nil, .pointer_offset=nil },
+    .command={ .pointer_object=nil, .pointer_offset=nil },
+    .byterate={ .pointer_object=nil, .pointer_offset=nil },
+    .codec_close={ .pointer_object=nil, .pointer_offset=nil },
+    .container_close={ .pointer_object=nil, .pointer_offset=nil },
+    .format_desc={ .pointer_object=nil, .pointer_offset=nil },
+    .virtual_io=0,
+    .vio={ .get_filelen=nil, .seek=nil, .read=nil, .write=nil,
+    .tell=nil }, .vio_user_data={ .pointer_object=nil, .pointer_offset=nil },
+    .iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .rchunks={ .count=nil, .used=nil, .chunks=nil },
+    .wchunks={ .count=nil, .used=nil, .chunks=nil },
+    .set_chunk={ .pointer_object=nil, .pointer_offset=nil },
+    .next_chunk_iterator={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_size={ .pointer_object=nil, .pointer_offset=nil },
+    .get_chunk_data={ .pointer_object=nil, .pointer_offset=nil } }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8 (00000000 00000000 00000000 00001000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.001s (removed 40 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 104 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.002s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.000s
+Slicing time: 0.000s (removed 29 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.005s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.048s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=32 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483647, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=0, .fileoffset=0,
+    .rsrclength=0, .dataoffset=0, .datalength=0,
+    .dataend=0, .blockwidth=0, .bytewidth=0,
+    .dither=0, .interleave=0, .last_op=0,
+    .read_current=0, .write_current=0, .container_data=0,
+    .codec_data=0, .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.001s (removed 29 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 28 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.035s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=32 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483647, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=0, .fileoffset=0,
+    .rsrclength=0, .dataoffset=0, .datalength=0,
+    .dataend=0, .blockwidth=0, .bytewidth=0,
+    .dither=0, .interleave=0, .last_op=0,
+    .read_current=0, .write_current=0, .container_data=0,
+    .codec_data=0, .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.002s (removed 28 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.006s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.004s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.027s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=32 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483647, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=0, .fileoffset=0,
+    .rsrclength=0, .dataoffset=0, .datalength=0,
+    .dataend=0, .blockwidth=0, .bytewidth=0,
+    .dither=0, .interleave=0, .last_op=0,
+    .read_current=0, .write_current=0, .container_data=0,
+    .codec_data=0, .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.002s (removed 27 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.001s (removed 26 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.034s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=32 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483647, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=0, .fileoffset=0,
+    .rsrclength=0, .dataoffset=0, .datalength=0,
+    .dataend=0, .blockwidth=0, .bytewidth=0,
+    .dither=0, .interleave=0, .last_op=0,
+    .read_current=0, .write_current=0, .container_data=0,
+    .codec_data=0, .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.001s (removed 26 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 25 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.032s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=32 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483647, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=0, .fileoffset=0,
+    .rsrclength=0, .dataoffset=0, .datalength=0,
+    .dataend=0, .blockwidth=0, .bytewidth=0,
+    .dither=0, .interleave=0, .last_op=0,
+    .read_current=0, .write_current=0, .container_data=0,
+    .codec_data=0, .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.001s (removed 25 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.008s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.001s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.034s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=32 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483647, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=0, .fileoffset=0,
+    .rsrclength=0, .dataoffset=0, .datalength=0,
+    .dataend=0, .blockwidth=0, .bytewidth=0,
+    .dither=0, .interleave=0, .last_op=0,
+    .read_current=0, .write_current=0, .container_data=0,
+    .codec_data=0, .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.001s (removed 24 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.001s (removed 23 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.039s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=48 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483647, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=0, .fileoffset=0,
+    .rsrclength=0, .dataoffset=0, .datalength=0,
+    .dataend=0, .blockwidth=0, .bytewidth=0,
+    .dither=0, .interleave=0, .last_op=0,
+    .read_current=0, .write_current=0, .container_data=0,
+    .codec_data=0, .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.002s (removed 23 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.002s
+Slicing time: 0.000s (removed 22 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.007s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.033s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=48 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=2147483647, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=0, .fileoffset=0,
+    .rsrclength=0, .dataoffset=0, .datalength=0,
+    .dataend=0, .blockwidth=0, .bytewidth=0,
+    .dither=0, .interleave=0, .last_op=0,
+    .read_current=0, .write_current=0, .container_data=0,
+    .codec_data=0, .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init
+  arithmetic overflow on add
+  CWE: CWE-190, CWE-191
+  !overflow("+", psf->endian, double64_caps)
+
+Slicing time: 0.002s (removed 22 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on add at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 175 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.003s
+Slicing time: 0.001s (removed 4 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 246 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.012s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.087s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=17 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=536870912, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=-1, .fileoffset=0,
+    .rsrclength=0, .dataoffset=-9223372036854775807 - 1, .datalength=0,
+    .dataend=4611686018427387904, .blockwidth=0,
+    .bytewidth=0, .dither=0, .interleave=0,
+    .last_op=0, .read_current=0, .write_current=0,
+    .container_data=0, .codec_data=0,
+    .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 246 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 246 column 4 function double64_init
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  psf->dataend > 0 => !overflow("-", psf->dataend, psf->dataoffset)
+
+Slicing time: 0.001s (removed 4 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on sub at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 246 column 4 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.075s
+
+[Counterexample]
+
+
+State 1 file /home/v4ni114/libsndfile-security-analysis/scripts/esbmc_double64_harness.c line 4 column 5 function main thread 0
+----------------------------------------------------
+  psf = { .canary={ .d=(double [2])0, .c=(signed char [16])0 }, .file={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=17 },
+    .rsrc={ .path={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 }, .dir={ .c=(signed char [1024])0, .wc=(signed short int [1024])0 },
+    .name={ .c=(signed char [256])0, .wc=(signed short int [256])0 },
+    .filedes=0,
+    .savedes=0, .do_not_close_descriptor=0, .mode=0 },
+    .syserr={ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 },
+    .parselog={ .buf = { 0 } },
+    .header={ .ptr = 0 }, .rwf_endian=0,
+    .strings={ .data=nil, .storage=0, .storage_len=0, .storage_used=0,
+    .flags=0 }, .Magick=0,
+    .unique_id=0, .error=0, .endian=536870912, .data_endswap=0,
+    .float_int_mult=0, .float_max=0.000000f, .scale_int_float=0,
+    .is_pipe=0, .pipeoffset=0, .add_clipping=0,
+    .sf={ .frames=0, .samplerate=0, .channels=1024, .format=0,
+    .sections=0, .seekable=0 }, .have_written=0,
+    .peak_info=0, .cues=0, .loop_info=0,
+    .instrument=0, .broadcast_16k=0, .cart_16k=0,
+    .channel_map=0, .filelength=9223372036854775807, .fileoffset=0,
+    .rsrclength=0, .dataoffset=-9223372036854775807 - 1, .datalength=0,
+    .dataend=-9223372036854775807 - 1, .blockwidth=0,
+    .bytewidth=0, .dither=0, .interleave=0,
+    .last_op=0, .read_current=0, .write_current=0,
+    .container_data=0, .codec_data=0,
+    .write_dither={ .type = 0 }, .read_dither={ .type = 0 },
+    .norm_double=0, .norm_float=0,
+    .auto_header=0, .ieee_replace=1, .read_short=0,
+    .read_int=0, .read_float=0, .read_double=0,
+    .write_short=0, .write_int=0, .write_float=0,
+    .write_double=0, .seek=0, .write_header=0,
+    .command=0, .byterate=0, .codec_close=0,
+    .container_close=0, .format_desc=0, .virtual_io=0,
+    .vio={ .get_filelen = 0 }, .vio_user_data=0,
+    .iterator=0, .rchunks={ .count = 0 }, .wchunks={ .count = 0 },
+    .set_chunk=0, .next_chunk_iterator=0,
+    .get_chunk_size=0, .get_chunk_data=0 }
+
+State 2 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 461 column 3 function double64_get_capability thread 0
+----------------------------------------------------
+  data = { .d=(double)0, .c=(unsigned char [8])0 }
+
+State 3 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 101 column 2 function double64_init thread 0
+----------------------------------------------------
+  psf->blockwidth = 8192 (00000000 00000000 00100000 00000000)
+
+State 4 file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 246 column 4 function double64_init thread 0
+----------------------------------------------------
+Violated property:
+  file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 246 column 4 function double64_init
+  arithmetic overflow on sub
+  CWE: CWE-190, CWE-191
+  !(psf->dataend > 0) => !overflow("-", psf->filelength, psf->dataoffset)
+
+Slicing time: 0.001s (removed 0 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'division by zero at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 254 column 2 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.013s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.029s
+Slicing time: 0.000s (removed 0 assignments)
+No solver specified; defaulting to bitwuzla
+Solving claim 'arithmetic overflow on div at file /home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c line 254 column 2 function double64_init' with solver Bitwuzla 0.9.0
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.009s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.029s
+BMC program time: 1.453s
+
+** Results:
+/esbmc-vfs/libc/library/libm/musl/__rem_pio2f.c
+  PASSED       [global.arithmetic-overflow.1]                    line  36  arithmetic overflow on floating-point ieee_div
+/esbmc-vfs/libc/library/libm/musl/cosf.c
+  PASSED       [global.arithmetic-overflow.2]                    line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)2) || !(isinf(IEEE_MUL((double)2, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.3]                    line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)1) || !(isinf(IEEE_MUL((double)1, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.4]                    line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)4) || !(isinf(IEEE_MUL((double)4, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.5]                    line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)3) || !(isinf(IEEE_MUL((double)3, 1.570796e+0)))]
+/esbmc-vfs/libc/library/libm/musl/exp2f_data.c
+  PASSED       [global.arithmetic-overflow.6]                    line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(6.755399e+15, (double)32)))]
+  PASSED       [global.arithmetic-overflow.7]                    line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(5.550362e-2, (double)32)))]
+  PASSED       [global.arithmetic-overflow.8]                    line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(5.550362e-2, (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.9]                    line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(IEEE_DIV(5.550362e-2, (double)32), (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.10]                   line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(2.402285e-1, (double)32)))]
+  PASSED       [global.arithmetic-overflow.11]                   line  12  arithmetic overflow on floating-point ieee_div [isinf(IEEE_DIV(2.402285e-1, (double)32)) || !(isinf(IEEE_DIV(IEEE_DIV(2.402285e-1, (double)32), (double)32)))]
+  PASSED       [global.arithmetic-overflow.12]                   line  12  arithmetic overflow on floating-point ieee_div [!(isinf(IEEE_DIV(6.931472e-1, (double)32)))]
+  PASSED       [global.arithmetic-overflow.13]                   line  12  arithmetic overflow on floating-point ieee_mul
+  PASSED       [global.arithmetic-overflow.14]                   line  12  arithmetic overflow on shl
+/esbmc-vfs/libc/library/libm/musl/sinf.c
+  PASSED       [global.arithmetic-overflow.15]                   line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)1) || !(isinf(IEEE_MUL((double)1, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.16]                   line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)2) || !(isinf(IEEE_MUL((double)2, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.17]                   line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)3) || !(isinf(IEEE_MUL((double)3, 1.570796e+0)))]
+  PASSED       [global.arithmetic-overflow.18]                   line  20  arithmetic overflow on floating-point ieee_mul [isinf((double)4) || !(isinf(IEEE_MUL((double)4, 1.570796e+0)))]
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c, function double64_get_capability
+  PASSED       [double64_get_capability.object-out-of-bounds.1]  line 468  dereference failure: Access to object out of bounds
+/home/v4ni114/libsndfile-security-analysis/target/libsndfile-1.0.28/src/double64.c, function double64_init
+  PASSED       [double64_init.object-out-of-bounds.1]            line  94  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.2]            line  95  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.3]            line 101  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.4]            line 103  dereference failure: Access to object out of bounds
+  FAILED       [double64_init.arithmetic-overflow.1]             line 104  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.2]             line 104  arithmetic overflow on add [!overflow("+", 536870912, 52)]
+  FAILED       [double64_init.arithmetic-overflow.3]             line 104  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.4]             line 104  arithmetic overflow on add [!overflow("+", 268435456, 35)]
+  FAILED       [double64_init.arithmetic-overflow.5]             line 104  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.6]             line 104  arithmetic overflow on add [!overflow("+", 536870912, 35)]
+  FAILED       [double64_init.arithmetic-overflow.7]             line 104  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.8]             line 104  arithmetic overflow on add [!overflow("+", 268435456, 52)]
+  FAILED       [double64_init.arithmetic-overflow.9]             line 104  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.10]            line 104  arithmetic overflow on add [!overflow("+", 536870912, 86)]
+  FAILED       [double64_init.arithmetic-overflow.11]            line 104  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.12]            line 104  arithmetic overflow on add [!overflow("+", 268435456, 69)]
+  FAILED       [double64_init.arithmetic-overflow.13]            line 104  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.14]            line 104  arithmetic overflow on add [!overflow("+", 536870912, 69)]
+  FAILED       [double64_init.arithmetic-overflow.15]            line 104  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.16]            line 104  arithmetic overflow on add [!overflow("+", 268435456, 86)]
+  PASSED       [double64_init.object-out-of-bounds.5]            line 104  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.6]            line 106  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.7]            line 107  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.8]            line 108  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.9]            line 109  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.10]           line 110  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.11]           line 114  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.12]           line 115  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.13]           line 116  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.14]           line 117  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.15]           line 118  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.16]           line 122  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.17]           line 123  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.18]           line 124  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.19]           line 125  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.20]           line 126  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.21]           line 130  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.22]           line 131  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.23]           line 132  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.24]           line 133  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.25]           line 134  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.26]           line 139  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.27]           line 140  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.28]           line 141  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.29]           line 142  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.30]           line 143  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.31]           line 147  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.32]           line 148  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.33]           line 149  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.34]           line 150  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.35]           line 151  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.36]           line 155  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.37]           line 156  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.38]           line 157  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.39]           line 158  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.40]           line 159  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.41]           line 163  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.42]           line 164  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.43]           line 165  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.44]           line 166  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.45]           line 167  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.46]           line 174  dereference failure: Access to object out of bounds
+  FAILED       [double64_init.arithmetic-overflow.17]            line 175  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.18]            line 175  arithmetic overflow on add [!overflow("+", 268435456, 35)]
+  FAILED       [double64_init.arithmetic-overflow.19]            line 175  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.20]            line 175  arithmetic overflow on add [!overflow("+", 536870912, 52)]
+  FAILED       [double64_init.arithmetic-overflow.21]            line 175  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.22]            line 175  arithmetic overflow on add [!overflow("+", 536870912, 35)]
+  FAILED       [double64_init.arithmetic-overflow.23]            line 175  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.24]            line 175  arithmetic overflow on add [!overflow("+", 268435456, 52)]
+  FAILED       [double64_init.arithmetic-overflow.25]            line 175  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.26]            line 175  arithmetic overflow on add [!overflow("+", 268435456, 69)]
+  FAILED       [double64_init.arithmetic-overflow.27]            line 175  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.28]            line 175  arithmetic overflow on add [!overflow("+", 536870912, 86)]
+  FAILED       [double64_init.arithmetic-overflow.29]            line 175  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.30]            line 175  arithmetic overflow on add [!overflow("+", 536870912, 69)]
+  FAILED       [double64_init.arithmetic-overflow.31]            line 175  arithmetic overflow on add [!overflow("+", psf->endian, double64_caps)]
+  PASSED       [double64_init.arithmetic-overflow.32]            line 175  arithmetic overflow on add [!overflow("+", 268435456, 86)]
+  PASSED       [double64_init.object-out-of-bounds.47]           line 175  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.48]           line 177  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.49]           line 178  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.50]           line 179  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.51]           line 180  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.52]           line 181  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.53]           line 185  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.54]           line 186  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.55]           line 187  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.56]           line 188  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.57]           line 189  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.58]           line 193  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.59]           line 194  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.60]           line 195  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.61]           line 196  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.62]           line 197  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.63]           line 201  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.64]           line 202  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.65]           line 203  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.66]           line 204  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.67]           line 205  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.68]           line 210  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.69]           line 211  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.70]           line 212  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.71]           line 213  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.72]           line 214  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.73]           line 218  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.74]           line 219  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.75]           line 220  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.76]           line 221  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.77]           line 222  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.78]           line 226  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.79]           line 227  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.80]           line 228  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.81]           line 229  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.82]           line 230  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.83]           line 234  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.84]           line 235  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.85]           line 236  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.86]           line 237  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.87]           line 238  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.88]           line 245  dereference failure: Access to object out of bounds
+  FAILED       [double64_init.arithmetic-overflow.33]            line 246  arithmetic overflow on sub [psf->dataend > 0 => !overflow("-", psf->dataend, psf->dataoffset)]
+  FAILED       [double64_init.arithmetic-overflow.34]            line 246  arithmetic overflow on sub [!(psf->dataend > 0) => !overflow("-", psf->filelength, psf->dataoffset)]
+  PASSED       [double64_init.object-out-of-bounds.89]           line 246  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.90]           line 250  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.object-out-of-bounds.91]           line 252  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.arithmetic-overflow.35]            line 254  arithmetic overflow on div
+  PASSED       [double64_init.object-out-of-bounds.92]           line 254  dereference failure: Access to object out of bounds
+  PASSED       [double64_init.division-by-zero.1]                line 254  division by zero
+
+** 18 of 147 properties failed, 129 passed
+Solver: Bitwuzla 0.9.0 • Decision procedure total time: 0.726s • Avg: 0.004s/property
+
+VERIFICATION FAILED
+ESBMC version 8.6.0 64-bit x86_64 linux

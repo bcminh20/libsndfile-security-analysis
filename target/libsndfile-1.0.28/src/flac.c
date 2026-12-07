@@ -185,6 +185,14 @@ flac_buffer_copy (SF_PRIVATE *psf)
 
 	channels = SF_MIN (frame->header.channels, FLAC__MAX_CHANNELS) ;
 
+	if (frame->header.channels != (unsigned) psf->sf.channels)
+	{	psf_log_printf (psf, "Error: FLAC frame changed from %d to %u channels\n"
+					"Nothing to do but to error out.\n",
+					psf->sf.channels, frame->header.channels) ;
+		psf->error = SFE_FLAC_BAD_HEADER ;
+		return 0 ;
+		} ;
+
 	if (pflac->ptr == NULL)
 	{	/*
 		** This pointer is reset to NULL each time the current frame has been
@@ -388,6 +396,12 @@ sf_flac_write_callback (const FLAC__StreamDecoder * UNUSED (decoder), const FLAC
 	pflac->wbuffer = buffer ;
 
 	flac_buffer_copy (psf) ;
+
+
+	if (psf->error != 0)
+	{	pflac->frame = NULL ;
+		return FLAC__STREAM_DECODER_WRITE_STATUS_ABORT ;
+		} ;
 
 	return FLAC__STREAM_DECODER_WRITE_STATUS_CONTINUE ;
 } /* sf_flac_write_callback */
@@ -928,11 +942,12 @@ flac_read_loop (SF_PRIVATE *psf, unsigned len)
 		flac_buffer_copy (psf) ;
 
 	/* Decode some more. */
-	while (pflac->pos < pflac->len)
-	{	if (FLAC__stream_decoder_process_single (pflac->fsd) == 0)
+	while (psf->error == 0 && pflac->pos < pflac->len)
+	{	pflac->frame = NULL ;
+		if (FLAC__stream_decoder_process_single (pflac->fsd) == 0)
 			break ;
 		state = FLAC__stream_decoder_get_state (pflac->fsd) ;
-		if (state >= FLAC__STREAM_DECODER_END_OF_STREAM)
+		if (psf->error != 0 || state >= FLAC__STREAM_DECODER_END_OF_STREAM)
 		{	psf_log_printf (psf, "FLAC__stream_decoder_get_state returned %s\n", FLAC__StreamDecoderStateString [state]) ;
 			/* Current frame is busted, so NULL the pointer. */
 			pflac->frame = NULL ;
